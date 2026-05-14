@@ -71,6 +71,34 @@ async function init() {
       nouvelle_valeur  TEXT,
       note             TEXT
     );
+
+    CREATE TABLE IF NOT EXISTS api_users (
+      id          SERIAL PRIMARY KEY,
+      email       TEXT UNIQUE NOT NULL,
+      api_key     TEXT UNIQUE NOT NULL,
+      plan        TEXT NOT NULL DEFAULT 'free',
+      quota_jour  INTEGER DEFAULT 100,
+      appels_jour INTEGER DEFAULT 0,
+      reset_date  DATE DEFAULT CURRENT_DATE,
+      created_at  TIMESTAMPTZ DEFAULT NOW(),
+      actif       BOOLEAN DEFAULT true
+    );
+
+    CREATE INDEX IF NOT EXISTS idx_api_key ON api_users(api_key);
+
+    CREATE TABLE IF NOT EXISTS api_logs (
+      id          SERIAL PRIMARY KEY,
+      user_fk     INTEGER REFERENCES api_users(id),
+      endpoint    TEXT,
+      methode     TEXT,
+      params      JSONB,
+      status_code INTEGER,
+      duree_ms    INTEGER,
+      created_at  TIMESTAMPTZ DEFAULT NOW()
+    );
+
+    CREATE INDEX IF NOT EXISTS idx_logs_user ON api_logs(user_fk);
+    CREATE INDEX IF NOT EXISTS idx_logs_date ON api_logs(created_at);
   `);
 
   // Villes par défaut
@@ -174,12 +202,18 @@ async function insertProcedure(data, villeCode = 'garoua') {
 // ── Requêtes de lecture ──────────────────────────────────────────────────────
 
 async function getAllProcedures() {
-  const res = await pool.query('SELECT * FROM procedures ORDER BY domaine, titre');
-  return res.rows;
+  try {
+    const res = await pool.query('SELECT * FROM procedures ORDER BY domaine, titre');
+    return res.rows;
+  } catch (err) {
+    console.error('[DB] Erreur getAllProcedures :', err.message);
+    throw err;
+  }
 }
 
 async function getProcedureComplete(id) {
-  const res = await pool.query('SELECT * FROM procedures WHERE id = $1', [id]);
+  try {
+    const res = await pool.query('SELECT * FROM procedures WHERE id = $1', [id]);
   if (!res.rows.length) return null;
   const proc = res.rows[0];
   const etapesRes = await pool.query(
@@ -190,9 +224,13 @@ async function getProcedureComplete(id) {
     'SELECT * FROM documents WHERE procedure_fk = $1',
     [id]
   );
-  proc.etapes = etapesRes.rows;
-  proc.documents_requis = docsRes.rows;
-  return proc;
+    proc.etapes = etapesRes.rows;
+    proc.documents_requis = docsRes.rows;
+    return proc;
+  } catch (err) {
+    console.error(`[DB] Erreur getProcedureComplete (${id}) :`, err.message);
+    throw err;
+  }
 }
 
 async function getAllProceduresCompletes() {
@@ -205,18 +243,28 @@ async function getAllProceduresCompletes() {
 }
 
 async function statsParDomaine() {
-  const res = await pool.query(`
-    SELECT domaine, COUNT(*) AS nb_procedures
-    FROM procedures
-    GROUP BY domaine
-    ORDER BY domaine
-  `);
-  return res.rows;
+  try {
+    const res = await pool.query(`
+      SELECT domaine, COUNT(*) AS nb_procedures
+      FROM procedures
+      GROUP BY domaine
+      ORDER BY domaine
+    `);
+    return res.rows;
+  } catch (err) {
+    console.error('[DB] Erreur statsParDomaine :', err.message);
+    throw err;
+  }
 }
 
 async function queryAll(sql, params = []) {
-  const res = await pool.query(sql, params);
-  return res.rows;
+  try {
+    const res = await pool.query(sql, params);
+    return res.rows;
+  } catch (err) {
+    console.error('[DB] Erreur queryAll :', err.message);
+    throw err;
+  }
 }
 
 async function close() {
