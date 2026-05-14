@@ -7,7 +7,7 @@ require('dotenv').config();
 const express    = require('express');
 const { Pool }   = require('pg');
 const rateLimit  = require('express-rate-limit');
-const { v4: uuidv4 } = require('uuid');
+const crypto     = require('crypto');
 
 const app  = express();
 const PORT = process.env.API_PORT || 3000;
@@ -104,14 +104,18 @@ async function auth(req, res, next) {
 
     // Logger l'appel (async, sans bloquer)
     const start = Date.now();
-    res.on('finish', () => {
-      pool.query(
-        `INSERT INTO api_logs (user_fk, endpoint, methode, params, status_code, duree_ms)
-         VALUES ($1,$2,$3,$4,$5,$6)`,
-        [user.id, req.path, req.method,
-         JSON.stringify({ ...req.query, ...req.params }),
-         res.statusCode, Date.now() - start]
-      ).catch(() => {});
+    res.on('finish', async () => {
+      try {
+        await pool.query(
+          `INSERT INTO api_logs (user_fk, endpoint, methode, params, status_code, duree_ms)
+           VALUES ($1,$2,$3,$4,$5,$6)`,
+          [user.id, req.path, req.method,
+           JSON.stringify({ ...req.query, ...req.params }),
+           res.statusCode, Date.now() - start]
+        );
+      } catch (logErr) {
+        console.error('Erreur lors du logging API :', logErr.message);
+      }
     });
 
     next();
@@ -188,7 +192,7 @@ app.post('/register', async (req, res) => {
       });
     }
 
-    const apiKey = `ercam_${uuidv4().replace(/-/g, '')}`;
+    const apiKey = `ercam_${crypto.randomBytes(24).toString('hex')}`;
     await client.query(
       `INSERT INTO api_users (email, api_key, plan, quota_jour)
        VALUES ($1, $2, 'free', $3)`,
@@ -204,7 +208,8 @@ app.post('/register', async (req, res) => {
       utilisation: `Ajoutez le header: X-Api-Key: ${apiKey}`,
     });
   } catch (err) {
-    res.status(500).json({ error: err.message });
+    console.error('Erreur lors de /register :', err);
+    res.status(500).json({ error: 'Une erreur interne est survenue lors de l\'enregistrement.' });
   } finally {
     client.release();
   }
@@ -239,6 +244,9 @@ app.get('/stats', async (req, res) => {
       par_ville:        parVille.rows,
       derniere_maj:     new Date().toISOString(),
     });
+  } catch (err) {
+    console.error('Erreur lors de /stats :', err);
+    res.status(500).json({ error: 'Impossible de récupérer les statistiques.' });
   } finally {
     client.release();
   }
@@ -307,8 +315,8 @@ app.get('/procedures', async (req, res) => {
     has_update, avec_etapes, avec_documents,
   } = req.query;
 
-  const pageNum  = Math.max(1, parseInt(page));
-  const limitNum = Math.min(100, Math.max(1, parseInt(limit)));
+  const pageNum  = Math.max(1, parseInt(page) || 1);
+  const limitNum = Math.min(100, Math.max(1, parseInt(limit) || 20));
   const offset   = (pageNum - 1) * limitNum;
 
   const client = await pool.connect();
@@ -370,6 +378,9 @@ app.get('/procedures', async (req, res) => {
         precedent: pageNum > 1 ? pageNum - 1 : null,
       },
     });
+  } catch (err) {
+    console.error('Erreur lors de /procedures :', err);
+    res.status(500).json({ error: 'Une erreur est survenue lors de la récupération des procédures.' });
   } finally {
     client.release();
   }
@@ -418,6 +429,9 @@ app.get('/procedures/:id', async (req, res) => {
       has_update_lf2026: mises_a_jour.rows.length > 0,
       mises_a_jour_lf2026: mises_a_jour.rows,
     });
+  } catch (err) {
+    console.error(`Erreur lors de /procedures/${id} :`, err);
+    res.status(500).json({ error: 'Une erreur est survenue lors de la récupération du détail de la procédure.' });
   } finally {
     client.release();
   }
@@ -434,7 +448,7 @@ app.get('/search', async (req, res) => {
     });
   }
 
-  const limitNum = Math.min(50, parseInt(limit));
+  const limitNum = Math.min(50, parseInt(limit) || 20);
   const client   = await pool.connect();
 
   try {
@@ -471,6 +485,9 @@ app.get('/search', async (req, res) => {
       total:      rows.length,
       filtres:    { ville: ville || 'toutes', domaine: domaine || 'tous' },
     });
+  } catch (err) {
+    console.error('Erreur lors de /search :', err);
+    res.status(500).json({ error: 'Une erreur est survenue lors de la recherche.' });
   } finally {
     client.release();
   }
