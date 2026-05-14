@@ -1,0 +1,36 @@
+{
+  "name": "eregulations-ohada",
+  "version": "2.0.0",
+  "description": "Plateforme eRegulations + simulateur OHADA pour entrepreneurs camerounais",
+  "main": "index.js",
+  "scripts": {
+    "start": "node api_server.js",
+    "start:web": "npm run start --prefix web",
+    "dev:api": "node api_server.js",
+    "dev:web": "npm run dev --prefix web",
+    "dev": "concurrently -k -n api,web -c green,cyan \"npm run dev:api\" \"npm run dev:web\"",
+    "build:web": "npm run build --prefix web",
+    "crawl": "node index.js",
+    "export": "node export.js",
+    "migrate": "node migrate.js",
+    "migrate:ohada": "psql \"%DATABASE_URL%\" -f web/migration.sql",
+    "import:loi": "node import_loi.js",
+    "db:tables": "node scripts/db-tables.js",
+    "db:query": "node scripts/db-query.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.8.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.2",
+    "pg": "^8.13.3",
+    "playwright": "^1.43.0",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

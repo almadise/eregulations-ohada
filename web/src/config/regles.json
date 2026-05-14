@@ -1,0 +1,186 @@
+{
+  "formes": {
+    "SARL": {
+      "nom": "Société à Responsabilité Limitée",
+      "capital_minimum": 1000000,
+      "capital_minimum_source": "Art. 311 AUSCGIE 2014",
+      "associes_minimum": 1,
+      "associes_maximum": 50,
+      "associes_source": "Art. 309 AUSCGIE 2014",
+      "appel_public_autorise": false,
+      "appel_public_source": "Art. 309 AUSCGIE 2014",
+      "responsabilite": "Limitée aux apports",
+      "responsabilite_source": "Art. 309 AUSCGIE 2014",
+      "scoring": {
+        "controle": 30,
+        "croissance": 15,
+        "levee_fonds": -20
+      },
+      "risques": [
+        "Cession de parts soumise à agrément des associés",
+        "Capital minimum de 1 000 000 FCFA requis",
+        "Nombre d'associés limité à 50"
+      ],
+      "avertissements_legaux": [
+        "Les cessions de parts sociales entre associés ou à des tiers sont soumises à l'agrément des autres associés (Art. 319 AUSCGIE 2014)",
+        "La transformation en SA est possible si le nombre d'associés dépasse 50 (Art. 376 AUSCGIE 2014)"
+      ],
+      "messages_ineligibilite": {
+        "capital_insuffisant": "Le capital social déclaré est inférieur au minimum légal de 1 000 000 FCFA requis pour une SARL (Art. 311 AUSCGIE 2014)",
+        "appel_public": "La SARL ne peut pas faire appel public à l'épargne (Art. 309 AUSCGIE 2014)",
+        "associes_excessif": "Le nombre d'associés dépasse le maximum légal de 50 pour une SARL (Art. 309 AUSCGIE 2014)"
+      }
+    },
+    "SA": {
+      "nom": "Société Anonyme",
+      "capital_minimum": 10000000,
+      "capital_minimum_source": "Art. 387 AUSCGIE 2014",
+      "capital_minimum_appel_public": 100000000,
+      "capital_minimum_appel_public_source": "Art. 824 AUSCGIE 2014",
+      "associes_minimum": 1,
+      "associes_source": "Art. 385 AUSCGIE 2014",
+      "appel_public_autorise": true,
+      "appel_public_source": "Art. 82 AUSCGIE 2014",
+      "responsabilite": "Limitée aux apports",
+      "responsabilite_source": "Art. 385 AUSCGIE 2014",
+      "scoring": {
+        "controle": 0,
+        "croissance": 25,
+        "levee_fonds": 40
+      },
+      "risques": [
+        "Commissaire aux comptes obligatoire",
+        "Gouvernance lourde",
+        "Capital minimum élevé (10 000 000 FCFA ou 100 000 000 FCFA si appel public)"
+      ],
+      "avertissements_legaux": [
+        "La SA doit obligatoirement désigner au moins un commissaire aux comptes (Art. 694 AUSCGIE 2014)",
+        "Si appel public à l'épargne, capital minimum de 100 000 000 FCFA (Art. 824 AUSCGIE 2014)",
+        "La SA peut être unipersonnelle depuis la réforme 2014 (Art. 385 AUSCGIE 2014)"
+      ],
+      "messages_ineligibilite": {
+        "capital_insuffisant": "Le capital social déclaré est inférieur au minimum légal de 10 000 000 FCFA requis pour une SA (Art. 387 AUSCGIE 2014)",
+        "capital_insuffisant_appel_public": "Pour une SA faisant appel public à l'épargne, le capital minimum est de 100 000 000 FCFA (Art. 824 AUSCGIE 2014)"
+      }
+    },
+    "SAS": {
+      "nom": "Société par Actions Simplifiée",
+      "capital_minimum": null,
+      "capital_minimum_source": "Art. 853-3 AUSCGIE 2014",
+      "associes_minimum": 1,
+      "associes_source": "Art. 853-2 AUSCGIE 2014",
+      "appel_public_autorise": false,
+      "appel_public_source": "Art. 853-4 AUSCGIE 2014",
+      "responsabilite": "Limitée aux apports",
+      "responsabilite_source": "Art. 853-1 AUSCGIE 2014",
+      "scoring": {
+        "controle": 25,
+        "croissance": 35,
+        "levee_fonds": 20
+      },
+      "risques": [
+        "Liberté statutaire = risque si statuts mal rédigés",
+        "Appel public à l'épargne interdit",
+        "Forme juridique récente dans l'espace OHADA, peu de jurisprudence"
+      ],
+      "avertissements_legaux": [
+        "La SAS ne peut pas procéder à une offre au public de titres financiers (Art. 853-4 AUSCGIE 2014)",
+        "Les statuts doivent organiser les conditions dans lesquelles la société est dirigée (Art. 853-6 AUSCGIE 2014)",
+        "Une SAS unipersonnelle (SASU) est possible depuis la réforme OHADA 2014 (Art. 853-2 AUSCGIE 2014)"
+      ],
+      "messages_ineligibilite": {
+        "appel_public": "La SAS ne peut pas faire appel public à l'épargne (Art. 853-4 AUSCGIE 2014)"
+      }
+    },
+    "SASU": {
+      "nom": "Société par Actions Simplifiée Unipersonnelle",
+      "capital_minimum": null,
+      "capital_minimum_source": "Art. 853-3 AUSCGIE 2014",
+      "associes_minimum": 1,
+      "associes_maximum": 1,
+      "associes_source": "Art. 853-2 AUSCGIE 2014",
+      "appel_public_autorise": false,
+      "appel_public_source": "Art. 853-4 AUSCGIE 2014",
+      "responsabilite": "Limitée aux apports",
+      "responsabilite_source": "Art. 853-1 AUSCGIE 2014",
+      "scoring": {
+        "controle": 30,
+        "croissance": 25,
+        "levee_fonds": 10
+      },
+      "risques": [
+        "Liberté statutaire = risque si statuts mal rédigés",
+        "Appel public à l'épargne interdit",
+        "Structure unipersonnelle : pas de possibilité d'accueillir de nouveaux associés sans transformation"
+      ],
+      "avertissements_legaux": [
+        "La SASU doit être constituée par un associé unique (Art. 853-2 AUSCGIE 2014)",
+        "La SASU ne peut pas procéder à une offre au public de titres financiers (Art. 853-4 AUSCGIE 2014)",
+        "En cas d'entrée d'un nouvel associé, la SASU devient automatiquement une SAS (Art. 853-2 AUSCGIE 2014)"
+      ],
+      "messages_ineligibilite": {
+        "associes_multiples": "La SASU est réservée à un associé unique. Pour plusieurs associés, choisir une SAS (Art. 853-2 AUSCGIE 2014)",
+        "appel_public": "La SASU ne peut pas faire appel public à l'épargne (Art. 853-4 AUSCGIE 2014)"
+      }
+    },
+    "SNC": {
+      "nom": "Société en Nom Collectif",
+      "capital_minimum": null,
+      "capital_minimum_source": "Art. 270 AUSCGIE 2014",
+      "associes_minimum": 2,
+      "associes_source": "Art. 270 AUSCGIE 2014",
+      "appel_public_autorise": false,
+      "appel_public_source": "Art. 270 AUSCGIE 2014",
+      "responsabilite": "Illimitée et solidaire sur le patrimoine personnel",
+      "responsabilite_source": "Art. 270 AUSCGIE 2014",
+      "scoring": {
+        "controle": 10,
+        "croissance": -10,
+        "levee_fonds": -30
+      },
+      "risques": [
+        "Responsabilité illimitée sur le patrimoine personnel",
+        "Solidarité entre associés pour les dettes sociales",
+        "Cession de parts nécessite l'accord unanime des associés"
+      ],
+      "avertissements_legaux": [
+        "Tous les associés ont la qualité de commerçant et répondent indéfiniment et solidairement des dettes sociales (Art. 270 AUSCGIE 2014)",
+        "La cession de parts est soumise au consentement unanime de tous les associés (Art. 277 AUSCGIE 2014)",
+        "Le décès d'un associé entraîne la dissolution sauf clause contraire dans les statuts (Art. 290 AUSCGIE 2014)"
+      ],
+      "messages_ineligibilite": {
+        "associe_unique": "La SNC requiert au minimum 2 associés (Art. 270 AUSCGIE 2014)"
+      }
+    },
+    "SCS": {
+      "nom": "Société en Commandite Simple",
+      "capital_minimum": null,
+      "capital_minimum_source": "Art. 293 AUSCGIE 2014",
+      "associes_minimum": 2,
+      "associes_source": "Art. 293 AUSCGIE 2014",
+      "appel_public_autorise": false,
+      "appel_public_source": "Art. 293 AUSCGIE 2014",
+      "responsabilite": "Illimitée pour les commandités, limitée aux apports pour les commanditaires",
+      "responsabilite_source": "Art. 293 AUSCGIE 2014",
+      "scoring": {
+        "controle": 5,
+        "croissance": -5,
+        "levee_fonds": -20
+      },
+      "risques": [
+        "Responsabilité illimitée sur le patrimoine personnel pour les associés commandités",
+        "Structure duale complexe (commandités / commanditaires)",
+        "Les commanditaires ne peuvent pas s'immiscer dans la gestion sous peine de perdre leur limitation de responsabilité"
+      ],
+      "avertissements_legaux": [
+        "Les associés commandités ont la qualité de commerçant et répondent indéfiniment et solidairement des dettes (Art. 293 AUSCGIE 2014)",
+        "Les associés commanditaires ne répondent des dettes qu'à concurrence de leurs apports (Art. 293 AUSCGIE 2014)",
+        "Un commanditaire qui s'immisce dans la gestion est responsable solidairement des dettes (Art. 306 AUSCGIE 2014)"
+      ],
+      "messages_ineligibilite": {
+        "associe_unique": "La SCS requiert au minimum 2 associés (1 commandité + 1 commanditaire) (Art. 293 AUSCGIE 2014)"
+      }
+    }
+  },
+  "disclaimer_standard": "Cette simulation est fournie à titre informatif uniquement. Elle ne constitue pas un conseil juridique. Les règles OHADA peuvent être complétées par des dispositions nationales spécifiques à chaque État membre. Consultez un professionnel du droit avant toute décision de création d'entreprise."
+}

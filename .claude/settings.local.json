@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node \"C:/Users/ALBERT/.claude/skills/playwright/scripts/run.js\" https://garoua.eregulations.org)",
+      "Bash(npm init:*)",
+      "Bash(npx playwright:*)",
+      "Bash(node scripts/run.js https://garoua.eregulations.org)",
+      "Bash(node -e \":*)",
+      "Bash(node -e \"const s = require\\(''node:sqlite''\\); console.log\\(''node:sqlite OK''\\)\")",
+      "Bash(node --experimental-sqlite -e \"require\\(''./db''\\).init\\(\\); require\\(''./db''\\).close\\(\\); console.log\\(''OK''\\)\")",
+      "Bash(node --experimental-sqlite -e \":*)",
+      "Bash(grep -v \"Use \\\\`node\")",
+      "Bash(node --experimental-sqlite index.js)",
+      "Bash(node --experimental-sqlite export.js)",
+      "Bash(ls -lh C:/eregulations-scraper/*.json C:/eregulations-scraper/*.csv C:/eregulations-scraper/*.db)",
+      "Bash(node -e \"const s = require\\(''sqlite3''\\); console.log\\(''sqlite3 version:'', s.VERSION\\)\")",
+      "Bash(node \"C:/Users/ALBERT/.claude/skills/playwright/scripts/run.js\" https://yaounde.eregulations.org)",
+      "Bash(node \"C:/Users/ALBERT/.claude/skills/playwright/scripts/run.js\" https://yaounde.eregulations.org/procedure/186/141?l=fr)",
+      "Bash(node scrape_yaounde.js)",
+      "Bash(node \"C:/Users/ALBERT/.claude/skills/playwright/scripts/run.js\" https://douala.eregulations.org)",
+      "Bash(node scrape_douala.js)",
+      "Bash(ls C:/eregulations-scraper/*.json)",
+      "Bash(ls C:/eregulations-scraper/*.csv)",
+      "Bash(node merge_villes.js)",
+      "Bash(ls C:/eregulations-scraper/.env*)",
+      "Bash(node -e \"require\\(''dotenv''\\).config\\(\\); console.log\\(''HOST:'', process.env.PG_HOST, ''| DB:'', process.env.PG_DATABASE, ''| USER:'', process.env.PG_USER, ''| PWD type:'', typeof process.env.PG_PASSWORD\\)\")",
+      "Bash(node migrate_multi_villes.js)",
+      "Bash(node link_conflits.js)"
+    ]
+  }
+}

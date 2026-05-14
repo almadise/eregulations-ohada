@@ -1,0 +1,3201 @@
+[
+  {
+    "procedure_id": "88_68",
+    "titre": "S'enregister comme commerçant individuel - Initiale",
+    "domaine": "Création d'entreprise",
+    "nb_etapes": 6,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Obtention du formulaire de demande d'extrait de casier judiciaire",
+        "href": "https://douala.eregulations.org/procedure/88/68/step/255?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Apposition du timbre fiscal sur la demande",
+        "href": "https://douala.eregulations.org/procedure/88/68/step/256?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Dépôt de la demande d'extrait de casier judiciaire",
+        "href": "https://douala.eregulations.org/procedure/88/68/step/257?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Retrait de l'extrait de casier judiciaire",
+        "href": "https://douala.eregulations.org/procedure/88/68/step/258?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Dépôt du dossier et paiement des frais de création d'entreprise",
+        "href": "https://douala.eregulations.org/procedure/88/68/step/259?l=fr"
+      },
+      {
+        "numero": 6,
+        "titre": "Retrait des pièces attestant la création de l'entreprise",
+        "href": "https://douala.eregulations.org/procedure/88/68/step/260?l=fr"
+      }
+    ],
+    "nb_documents": 11,
+    "documents_requis": [
+      {
+        "nom": "Demande de l'extrait de casier judiciaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande de l'extrait de casier judiciaire timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Acte de naissance",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Extrait de casier judiciaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration sur l'honneur",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Plan de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pièce d'identité",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Acte de mariage",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Formulaire unique de création d'entreprise",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Formulaire de demande de carte de contribuable",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Formulaire de demande d’immatriculation au registre de commerce",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Immatriculation RCCM - personne physique",
+      "Carte de contribuable - personne physique",
+      "Attestation d'exonération de la patente"
+    ],
+    "cout_total": "Coût de la procédure CFA 43,600",
+    "cout_details": "Coût de la procédure CFA 43,600 Détails du coût CFA 1,000 pour le timbre fiscal à apposer sur l'extrait de casier judiciaire CFA 1,000 pour les frais d'établissement de l'extrait de casier judiciaire CFA 100 de frais de recherche CFA 21,500 pour les frais d'immatriculation au registre de commerce CFA 20,000 de droits fixes d'enregistrement",
+    "duree_min": "3 j",
+    "duree_max": "15 j",
+    "duree_raw": "min max Durée totale: 3 j 15 j dont: Files d'attente (cumul): 30mn 1h. Temps au guichet: 30mn 50mn Attente entre les étapes (cumul): 3 j 16 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/88/68?l=fr",
+    "date_scraping": "2026-03-30T00:09:33.966Z"
+  },
+  {
+    "procedure_id": "89_69",
+    "titre": "S'enregister comme commerçant individuel - Simplifiée",
+    "domaine": "Création d'entreprise",
+    "nb_etapes": 2,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Dépôt du dossier et paiement des frais de création d'entreprise",
+        "href": "https://douala.eregulations.org/procedure/89/69/step/261?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Retrait des pièces attestant la création de l'entreprise",
+        "href": "https://douala.eregulations.org/procedure/89/69/step/262?l=fr"
+      }
+    ],
+    "nb_documents": 5,
+    "documents_requis": [
+      {
+        "nom": "Déclaration sur l'honneur",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Plan de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pièce d'identité",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Acte de mariage",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Récépissé de dépôt dossier CFCE",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Immatriculation RCCM - personne physique",
+      "Carte de contribuable - personne physique",
+      "Attestation d'exonération de la patente"
+    ],
+    "cout_total": "Coût de la procédure CFA 41,500",
+    "cout_details": "Coût de la procédure CFA 41,500 Détails du coût CFA 21,500 pour les frais d'immatriculation au registre de commerce CFA 20,000 de droits fixes d'enregistrement",
+    "duree_min": "2 j",
+    "duree_max": "3 j",
+    "duree_raw": "min max Durée totale: 2 j 3 j dont: Files d'attente (cumul): 10mn 25mn Temps au guichet: 15mn 25mn Attente entre les étapes (cumul): 2 j 3 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/89/69?l=fr",
+    "date_scraping": "2026-03-30T00:09:39.993Z"
+  },
+  {
+    "procedure_id": "91_84",
+    "titre": "Déposer un dossier au CFCE",
+    "domaine": "Création d'entreprise",
+    "nb_etapes": 3,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Obtenir les formulaires",
+        "href": "https://douala.eregulations.org/procedure/91/84/step/1445?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Déposer le dossier de création d'entreprise au CFCE",
+        "href": "https://douala.eregulations.org/procedure/91/84/step/2?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Retirer les pièces attestant la création de l'entreprise",
+        "href": "https://douala.eregulations.org/procedure/91/84/step/3?l=fr"
+      }
+    ],
+    "nb_documents": 7,
+    "documents_requis": [
+      {
+        "nom": "Déclaration sur l'honneur des antécédents judiciaires",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Plan de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pièce d'identité",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Acte de mariage",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Lettre de demande d'immatriculation au RCCM",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande d'immatriculation au RCCM",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Récépissé de dépôt dossier CFCE",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Immatriculation RCCM - personne physique",
+      "Reçu de paiement des frais d'immatriculation au registre de commerce",
+      "Quittance des droits d'enregistrement du registre de commerce",
+      "Attestation de création d'entreprise"
+    ],
+    "cout_total": "Coût de la procédure CFA 41,500",
+    "cout_details": "Coût de la procédure CFA 41,500 Détails du coût CFA 21,500 pour les frais d'immatriculation au registre de commerce CFA 20,000 de droits fixes d'enregistrement",
+    "duree_min": "1 j",
+    "duree_max": "3 j",
+    "duree_raw": "min max Durée totale: 1 j 3 j dont: Files d'attente (cumul): 10mn 40mn Temps au guichet: 15mn 35mn Attente entre les étapes (cumul): 1 j 3 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/91/84?l=fr",
+    "date_scraping": "2026-03-30T00:09:47.020Z"
+  },
+  {
+    "procedure_id": "92_85",
+    "titre": "Déposer un dossier en ligne",
+    "domaine": "Création d'entreprise",
+    "nb_etapes": 3,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Déposer le dossier de création d'entreprise en ligne",
+        "href": "https://douala.eregulations.org/procedure/92/85/step/1442?l=fr"
+      },
+      {
+        "numero": null,
+        "titre": "Payer les frais au CFCE",
+        "href": "https://douala.eregulations.org/procedure/92/85/step/1443?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Retirer les pièces attestant la création de l'entreprise",
+        "href": "https://douala.eregulations.org/procedure/92/85/step/1444?l=fr"
+      }
+    ],
+    "nb_documents": 4,
+    "documents_requis": [
+      {
+        "nom": "Plan de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pièce d'identité",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Acte de mariage",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Reçu de paiement CFCE",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Immatriculation RCCM - personne physique",
+      "Carte de contribuable - personne physique",
+      "Fiche CNPS Employeur",
+      "Certificat CNPS Salarié"
+    ],
+    "cout_total": "Coût de la procédure CFA 41,500",
+    "cout_details": "Coût de la procédure CFA 41,500 Détails du coût CFA 21,500 pour les frais d'immatriculation au registre de commerce CFA 20,000 de droits fixes d'enregistrement",
+    "duree_min": "1 j",
+    "duree_max": "3 j",
+    "duree_raw": "min max Durée totale: 1 j 3 j dont: Files d'attente (cumul): 5mn 30mn Temps au guichet: 10mn 25mn Attente entre les étapes (cumul): 1 j 3 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/92/85?l=fr",
+    "date_scraping": "2026-03-30T00:09:54.975Z"
+  },
+  {
+    "procedure_id": "93_86",
+    "titre": "Statuts sous seing privé",
+    "domaine": "Création d'entreprise",
+    "nb_etapes": 3,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Authentifier les statuts sous seing privé",
+        "href": "https://douala.eregulations.org/procedure/93/86/step/1447?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Déposer le dossier de création d'entreprise",
+        "href": "https://douala.eregulations.org/procedure/93/86/step/1448?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Retirer les pièces attestant la création d'entreprise",
+        "href": "https://douala.eregulations.org/procedure/93/86/step/1449?l=fr"
+      }
+    ],
+    "nb_documents": 9,
+    "documents_requis": [
+      {
+        "nom": "Modèle de statuts SARL unipersonnelle",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Statuts authentifiés par le chef de centre",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande d'immatriculation au RCCM",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Lettre de demande d'immatriculation au RCCM",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration sur l'honneur des antécédents judiciaires",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pièce d'identité",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Extrait d'immatriculation RCCM",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Plan de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Récépissé de dépôt dossier CFCE",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Immatriculation rccm - personne morale",
+      "Attestation de création d'entreprise"
+    ],
+    "cout_total": "Coût de la procédure CFA 63,125",
+    "cout_details": "Coût de la procédure CFA 63,125 Détails du coût CFA 21,000 pour les frais d'immatriculation au registre de commerce CFA 20,000 pour les frais d'enregistrement aux impôts du registre de commerce CFA 9,000 pour les timbres fiscaux apposés sur les statuts CFA 13,125 pour la apublication de l'annonce légale dans Cameroon Tribune",
+    "duree_min": "1 j",
+    "duree_max": "1 j",
+    "duree_raw": "min max Durée totale: 1 j 1 j dont: Files d'attente (cumul): 25mn 50mn Temps au guichet: 15mn 35mn",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/93/86?l=fr",
+    "date_scraping": "2026-03-30T00:10:01.927Z"
+  },
+  {
+    "procedure_id": "94_87",
+    "titre": "Statuts notarés",
+    "domaine": "Création d'entreprise",
+    "nb_etapes": 12,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Obtention des formulaires de demande d'extrait de casier judiciaire",
+        "href": "https://douala.eregulations.org/procedure/94/87/step/223?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Apposition des timbres fiscaux sur les demandes",
+        "href": "https://douala.eregulations.org/procedure/94/87/step/224?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Dépôt des demandes d'extrait de casier judiciaire",
+        "href": "https://douala.eregulations.org/procedure/94/87/step/225?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Retrait des extraits de casier judiciaire",
+        "href": "https://douala.eregulations.org/procedure/94/87/step/226?l=fr"
+      },
+      {
+        "numero": null,
+        "titre": "Demande de statuts notariés et paiement des frais",
+        "href": "https://douala.eregulations.org/procedure/94/87/step/11?l=fr"
+      },
+      {
+        "numero": null,
+        "titre": "Ouverture d'un compte pour société en création",
+        "href": "https://douala.eregulations.org/procedure/94/87/step/5?l=fr"
+      },
+      {
+        "numero": null,
+        "titre": "Dépôt du capital social à la banque",
+        "href": "https://douala.eregulations.org/procedure/94/87/step/6?l=fr"
+      },
+      {
+        "numero": null,
+        "titre": "Obtention de l'attestation de dépôt du capital social",
+        "href": "https://douala.eregulations.org/procedure/94/87/step/115?l=fr"
+      },
+      {
+        "numero": null,
+        "titre": "Signature des statuts notariés",
+        "href": "https://douala.eregulations.org/procedure/94/87/step/7?l=fr"
+      },
+      {
+        "numero": null,
+        "titre": "Retrait des statuts notariés",
+        "href": "https://douala.eregulations.org/procedure/94/87/step/9?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Dépôt du dossier au CFCE",
+        "href": "https://douala.eregulations.org/procedure/94/87/step/228?l=fr"
+      },
+      {
+        "numero": 6,
+        "titre": "Retrait de l'attestation de création d'entreprise",
+        "href": "https://douala.eregulations.org/procedure/94/87/step/229?l=fr"
+      }
+    ],
+    "nb_documents": 17,
+    "documents_requis": [
+      {
+        "nom": "Demande de l'extrait de casier judiciaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande de l'extrait de casier judiciaire timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Acte de naissance (x 2)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pièce d'identité (x 3)",
+        "obligatoire": 0
+      },
+      {
+        "nom": "Déclaration sur l'honneur des antécédents judiciaires",
+        "obligatoire": 0
+      },
+      {
+        "nom": "Extrait de casier judiciaire",
+        "obligatoire": 0
+      },
+      {
+        "nom": "Pouvoir authentique",
+        "obligatoire": 0
+      },
+      {
+        "nom": "Registre de Commerce et du Crédit Mobilier (RCCM) de la société associée",
+        "obligatoire": 0
+      },
+      {
+        "nom": "Procès verbal de nomination du ou des représentants (original) de la société associée",
+        "obligatoire": 0
+      },
+      {
+        "nom": "Attestation de constitution de société",
+        "obligatoire": 0
+      },
+      {
+        "nom": "Bordereau de versement",
+        "obligatoire": 0
+      },
+      {
+        "nom": "Attestation de domiciliation bancaire",
+        "obligatoire": 0
+      },
+      {
+        "nom": "Reçu de versement du capital social",
+        "obligatoire": 0
+      },
+      {
+        "nom": "Attestation de dépôt du capital",
+        "obligatoire": 0
+      },
+      {
+        "nom": "Plan de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Immatriculation rccm - personne morale",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Récepissé de dépôt",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Immatriculation rccm - personne morale",
+      "Attestation de création d'entreprise"
+    ],
+    "cout_total": "Coût de la procédure CFA 4,100",
+    "cout_details": "Coût de la procédure CFA 4,100 Détails du coût CFA 2,000 pour les timbres fiscaux à apposer sur les extraits de casier judiciaire CFA 2,000 pour les frais d'établissement de deux extraits de casier judiciaire CFA 100 de frais de recherche",
+    "duree_min": "3 j",
+    "duree_max": "7 j",
+    "duree_raw": "min max Durée totale: 3 j 7 j dont: Files d'attente (cumul): 25mn 45mn Temps au guichet: 20mn 35mn Attente entre les étapes (cumul): 3 j 8 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/94/87?l=fr",
+    "date_scraping": "2026-03-30T00:10:08.989Z"
+  },
+  {
+    "procedure_id": "87_71",
+    "titre": "Créer une société locale - Initiale",
+    "domaine": "Création d'entreprise",
+    "nb_etapes": 12,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Obtention des formulaires de demande d'extrait de casier judiciaire",
+        "href": "https://douala.eregulations.org/procedure/87/71/step/263?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Apposition des timbres fiscaux sur les demandes",
+        "href": "https://douala.eregulations.org/procedure/87/71/step/264?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Dépôt des demandes d'extrait de casier judiciaire",
+        "href": "https://douala.eregulations.org/procedure/87/71/step/266?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Retrait des extraits de casier judiciaire",
+        "href": "https://douala.eregulations.org/procedure/87/71/step/267?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Demande de statuts notariés et paiement des frais",
+        "href": "https://douala.eregulations.org/procedure/87/71/step/268?l=fr"
+      },
+      {
+        "numero": 6,
+        "titre": "Ouverture d'un compte pour société en création",
+        "href": "https://douala.eregulations.org/procedure/87/71/step/269?l=fr"
+      },
+      {
+        "numero": 7,
+        "titre": "Dépôt du capital social à la banque",
+        "href": "https://douala.eregulations.org/procedure/87/71/step/270?l=fr"
+      },
+      {
+        "numero": 8,
+        "titre": "Obtention de l'attestation de dépôt du capital social",
+        "href": "https://douala.eregulations.org/procedure/87/71/step/271?l=fr"
+      },
+      {
+        "numero": 9,
+        "titre": "Signature des statuts notariés",
+        "href": "https://douala.eregulations.org/procedure/87/71/step/273?l=fr"
+      },
+      {
+        "numero": 10,
+        "titre": "Retrait des statuts notarés et du registre de commerce",
+        "href": "https://douala.eregulations.org/procedure/87/71/step/274?l=fr"
+      },
+      {
+        "numero": 11,
+        "titre": "Dépôt du dossier d'obtention de la carte de contribuable et de l'attestation d'éxonération à la patente",
+        "href": "https://douala.eregulations.org/procedure/87/71/step/275?l=fr"
+      },
+      {
+        "numero": 12,
+        "titre": "Retrait de la carte de contribuable et de l'attestation d'éxonération à la patente",
+        "href": "https://douala.eregulations.org/procedure/87/71/step/277?l=fr"
+      }
+    ],
+    "nb_documents": 18,
+    "documents_requis": [
+      {
+        "nom": "Demande de l'extrait de casier judiciaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande de l'extrait de casier judiciaire timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Acte de naissance (x 2)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pièce d'identité (x 3)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration sur l'honneur des antécédents judiciaires",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Extrait de casier judiciaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pouvoir authentique",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Registre de Commerce et du Crédit Mobilier (RCCM) de la société associée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Procès verbal de nomination du ou des représentants (original) de la société associée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Attestation de constitution de société",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Bordereau de versement",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Attestation de domiciliation bancaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Reçu de versement du capital social",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Attestation de dépôt du capital",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Statuts enregistrés de la société mère le cas échéant",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Registre de commerce",
+        "obligatoire": 1
+      },
+      {
+        "nom": "plan de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Récepissé de dépôt",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Immatriculation rccm - personne morale",
+      "Carte de contribuable - personne morale",
+      "Attestation d'éxonération à la patente"
+    ],
+    "cout_total": "Le coût total de la procédure est estimé à CFA 309,600",
+    "cout_details": "Le coût total de la procédure est estimé à CFA 309,600 changer les valeurs en fonction de vôtre situation Détails du coût Calculer les coûts CFA 2,000 pour les timbres fiscaux à apposer sur les extraits de casier judiciaire CFA 2,000 pour les frais d'établissement de deux extraits de casier judiciaire CFA 100 de frais de recherche CFA 60,000 de timbres fiscaux à apposer sur chacune des 15 pages des 4 exemplaires des statuts CFA 4,000 de timbres fiscaux à apposer sur les 4 exemplaires de la déclaration de souscription et du versement du capital social 2 % - CFA 20,000 du montant du capital social pour les émoluments du notaire 1,000,000 CFA 56,500 pour les frais de registre de commerce CFA 115,000 pour la publication de l'annonce légale CFA 50,000 pour les débours: photocopies, papier, ...e",
+    "duree_min": "7 j",
+    "duree_max": "20 j",
+    "duree_raw": "min max Durée totale: 7 j 20 j dont: Files d'attente (cumul): 1h. 1h. 45mn Temps au guichet: 2h. 3h. Attente entre les étapes (cumul): 7 j 21 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/87/71?l=fr",
+    "date_scraping": "2026-03-30T00:10:15.974Z"
+  },
+  {
+    "procedure_id": "90_72",
+    "titre": "Créer une société locale - Simplifiée",
+    "domaine": "Création d'entreprise",
+    "nb_etapes": 7,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Demande de statuts notariés et paiement des frais",
+        "href": "https://douala.eregulations.org/procedure/90/72/step/406?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Ouverture d'un compte pour société en création",
+        "href": "https://douala.eregulations.org/procedure/90/72/step/407?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Dépôt du capital social à la banque",
+        "href": "https://douala.eregulations.org/procedure/90/72/step/408?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Obtention de l'attestation de dépôt du capital social",
+        "href": "https://douala.eregulations.org/procedure/90/72/step/409?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Retrait des statuts notariés",
+        "href": "https://douala.eregulations.org/procedure/90/72/step/410?l=fr"
+      },
+      {
+        "numero": 6,
+        "titre": "Dépôt du dossier et paiement des frais de création d'entrepriser",
+        "href": "https://douala.eregulations.org/procedure/90/72/step/411?l=fr"
+      },
+      {
+        "numero": 7,
+        "titre": "Retrait des pièces attestant la création de l'entreprise",
+        "href": "https://douala.eregulations.org/procedure/90/72/step/412?l=fr"
+      }
+    ],
+    "nb_documents": 16,
+    "documents_requis": [
+      {
+        "nom": "Pièce d'identité (x 3)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration sur l'honneur des antécédents judiciaires",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Extrait de casier judiciaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pouvoir authentique",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Registre de Commerce et du Crédit Mobilier (RCCM) de la société associée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Procès verbal de nomination du ou des représentants (original) de la société associée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Acte de naissance",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Attestation de constitution de société",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Bordereau de versement",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Attestation de domiciliation bancaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Reçu de versement du capital social",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Attestation de dépôt du capital",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Statuts enregistrés de la société mère le cas échéant",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Registre de commerce",
+        "obligatoire": 1
+      },
+      {
+        "nom": "plan de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Récepissé de dépôt",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Carte de contribuable - personne morale",
+      "Attestation d'éxonération à la patente"
+    ],
+    "cout_total": "Le coût total de la procédure est estimé à CFA 178,000",
+    "cout_details": "Le coût total de la procédure est estimé à CFA 178,000 changer les valeurs en fonction de vôtre situation Détails du coût Calculer les coûts CFA 60,000 de timbres fiscaux à apposer sur chacune des 15 pages des 4 exemplaires des statuts CFA 4,000 de timbres fiscaux à apposer sur les 4 exemplaires de la déclaration de souscription et du versement du capital social 2 % - CFA 20,000 du montant du capital social pour les émoluments du notaire 1,000,000 CFA 50,000 pour les débours: photocopies, papier, ...etc. CFA 41,500 pour le registre de commerce CFA 2,500 pour la publication de l'annonce légale",
+    "duree_min": "5 j",
+    "duree_max": "8 j",
+    "duree_raw": "min max Durée totale: 5 j 8 j dont: Files d'attente (cumul): 40mn 1h. 10mn Temps au guichet: 1h. 45mn 2h. 35mn Attente entre les étapes (cumul): 5 j 8 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/90/72?l=fr",
+    "date_scraping": "2026-03-30T00:10:22.680Z"
+  },
+  {
+    "procedure_id": "8_9",
+    "titre": "Créer une succursale",
+    "domaine": "Création d'entreprise",
+    "nb_etapes": 9,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Obtention du formulaire de demande d'extrait de casier judiciaire",
+        "href": "https://douala.eregulations.org/procedure/8/9/step/379?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Apposition du timbre fiscal sur la demande",
+        "href": "https://douala.eregulations.org/procedure/8/9/step/380?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Dépôt de la demande d'extrait de casier judiciaire",
+        "href": "https://douala.eregulations.org/procedure/8/9/step/381?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Retrait de l'extrait de casier judiciaire",
+        "href": "https://douala.eregulations.org/procedure/8/9/step/382?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Dépôt du dossier de création d'une succursale chez le notaire",
+        "href": "https://douala.eregulations.org/procedure/8/9/step/383?l=fr"
+      },
+      {
+        "numero": 6,
+        "titre": "Paiement des frais et signature des actes notariés",
+        "href": "https://douala.eregulations.org/procedure/8/9/step/384?l=fr"
+      },
+      {
+        "numero": 7,
+        "titre": "Retrait des documents attestant de la création d'une succursale",
+        "href": "https://douala.eregulations.org/procedure/8/9/step/385?l=fr"
+      },
+      {
+        "numero": 8,
+        "titre": "Dépôt du dossier au CFCE",
+        "href": "https://douala.eregulations.org/procedure/8/9/step/387?l=fr"
+      },
+      {
+        "numero": 9,
+        "titre": "Retrait de l'attestation de création d'entreprise",
+        "href": "https://douala.eregulations.org/procedure/8/9/step/388?l=fr"
+      }
+    ],
+    "nb_documents": 10,
+    "documents_requis": [
+      {
+        "nom": "Demande de l'extrait de casier judiciaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande de l'extrait de casier judiciaire timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Acte de naissance",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Statuts enregistrés de la société mère le cas échéant (x 2)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Extrait de casier judiciaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pièce d'identité",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pouvoir authentique",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Procès verbal de nomination du ou des représentants (original) de la société associée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Registre de commerce certifié de la société mère",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Récepissé de dépôt",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Attestation de création d'entreprise"
+    ],
+    "cout_total": "Coût de la procédure CFA 177,136.5",
+    "cout_details": "Coût de la procédure CFA 177,136.5 Détails du coût CFA 1,000 pour le timbre fiscal à apposer sur l'extrait de casier judiciaire CFA 1,000 pour les frais d'établissement de l'extrait de casier judiciaire CFA 100 de frais de recherche CFA 36.5 Pour l'obtention du RCCM CFA 20,000 Pour les frais de timbres de toutes les pages des expéditions CFA 15,000 Pour les frais de timbres de la minute des statuts CFA 10,000 Pour les frais de timbres de la minute du PV nommant le representant de la succursale CFA 60,000 Pour les expéditions des statuts et du procès verbal nommant le representant. CFA 50,000 Pour les débours CFA 20,000 Pour les émoluments de notaire pour un montant de capital social s'élevant à 1000000",
+    "duree_min": "10 j",
+    "duree_max": "16 j",
+    "duree_raw": "min max Durée totale: 10 j 16 j dont: Files d'attente (cumul): 40mn 1h. 20mn Temps au guichet: 40mn 1h. 10mn Attente entre les étapes (cumul): 10 j 17 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/8/9?l=fr",
+    "date_scraping": "2026-03-30T00:10:30.302Z"
+  },
+  {
+    "procedure_id": "27_14",
+    "titre": "Enregistrement du contrat de bail",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 5,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Apposition des timbres fiscaux sur le contrat de bail",
+        "href": "https://douala.eregulations.org/procedure/27/14/step/43?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Dépôt du contrat de bail à enregistrer",
+        "href": "https://douala.eregulations.org/procedure/27/14/step/48?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Retrait du contrat portant le montant à payer",
+        "href": "https://douala.eregulations.org/procedure/27/14/step/52?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Paiement des frais d'enregistrement",
+        "href": "https://douala.eregulations.org/procedure/27/14/step/50?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Retrait du contrat de bail enregistré et de la quittance",
+        "href": "https://douala.eregulations.org/procedure/27/14/step/165?l=fr"
+      }
+    ],
+    "nb_documents": 4,
+    "documents_requis": [
+      {
+        "nom": "Contrat de bail",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Contrat de bail timbré",
+        "obligatoire": 1
+      },
+      {
+        "nom": "contrat de bail portant la décharge (x 2)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "contrat portant le montant à payer",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Contrat de bail enregistré"
+    ],
+    "cout_total": "Le coût total de la procédure est estimé à CFA 8,000",
+    "cout_details": "Le coût total de la procédure est estimé à CFA 8,000 changer les valeurs en fonction de vôtre situation Détails du coût Calculer les coûts CFA 8,000 pour les timbres fiscaux à apposer chacune des 2 pages de l'original et des 3 copies du contrat de bail 10 % - CFA 0 du montant du loyer annuel 0",
+    "duree_min": "2 j",
+    "duree_max": "4 j",
+    "duree_raw": "min max Durée totale: 2 j 4 j dont: Files d'attente (cumul): 25mn 1h. 5mn Temps au guichet: 25mn 45mn Attente entre les étapes (cumul): 2 j 4 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/27/14?l=fr",
+    "date_scraping": "2026-03-30T00:10:37.218Z"
+  },
+  {
+    "procedure_id": "18_11",
+    "titre": "Obtention de l'attestation de non redevance",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 3,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Apposition des timbres fiscaux sur la demande et une feuille de papier vierge",
+        "href": "https://douala.eregulations.org/procedure/18/11/step/68?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Dépôt du dossier d'obtention de l'attestation de non redevance",
+        "href": "https://douala.eregulations.org/procedure/18/11/step/69?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Retrait de l'attestation de non redevance",
+        "href": "https://douala.eregulations.org/procedure/18/11/step/71?l=fr"
+      }
+    ],
+    "nb_documents": 7,
+    "documents_requis": [
+      {
+        "nom": "Demande d'une attestation de non redevance",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Papier vierge format A4",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande d'une attestation de non redevance",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Feuille de papier blanc de format A4 timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Titre de patente",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Carte de contribuable",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Copie de la demande portant décharge",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Attestation de non redevance"
+    ],
+    "cout_total": "Coût de la procédure CFA 2,000",
+    "cout_details": "Coût de la procédure CFA 2,000 Détails du coût CFA 2,000 pour les timbres fiscaux à apposer sur la demande et sur la feuille de papier qui servira à imprimer l'attestation de non redevance",
+    "duree_min": "1 j",
+    "duree_max": "2 j",
+    "duree_raw": "min max Durée totale: 1 j 2 j dont: Files d'attente (cumul): 15mn 30mn Temps au guichet: 25mn 45mn Attente entre les étapes (cumul): 1 j 2 j",
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/18/11?l=fr",
+    "date_scraping": "2026-03-30T00:10:44.596Z"
+  },
+  {
+    "procedure_id": "20_12",
+    "titre": "Obtention de l'attestation de localisation",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 2,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Dépôt du dossier de localisation",
+        "href": "https://douala.eregulations.org/procedure/20/12/step/53?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Retrait de l'attestation de localisation",
+        "href": "https://douala.eregulations.org/procedure/20/12/step/54?l=fr"
+      }
+    ],
+    "nb_documents": 3,
+    "documents_requis": [
+      {
+        "nom": "Plan de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Contrat de bail",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Carte de contribuable",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Attestation de localisation"
+    ],
+    "cout_total": null,
+    "cout_details": "Procédure gratuite",
+    "duree_min": "1 j",
+    "duree_max": "1 j",
+    "duree_raw": "min max Durée totale: 1 j 1 j dont: Files d'attente (cumul): 10mn 25mn Temps au guichet: 10mn 10mn Attente entre les étapes (cumul): 0 j 1 j",
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/20/12?l=fr",
+    "date_scraping": "2026-03-30T00:10:51.385Z"
+  },
+  {
+    "procedure_id": "21_15",
+    "titre": "Obtention du certificat d'imposition",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 3,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Apposition du timbre fiscal sur la demande et sur une feulle de papier vierge",
+        "href": "https://douala.eregulations.org/procedure/21/15/step/78?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Dépôt du dossier d'obtention du certificat d'imposition",
+        "href": "https://douala.eregulations.org/procedure/21/15/step/79?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Retrait du certificat d'imposition",
+        "href": "https://douala.eregulations.org/procedure/21/15/step/80?l=fr"
+      }
+    ],
+    "nb_documents": 7,
+    "documents_requis": [
+      {
+        "nom": "Demande de certificat d'imposition",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Papier vierge format A4",
+        "obligatoire": 1
+      },
+      {
+        "nom": "demande de certificat d'imposition timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Feuille de papier vierge - timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Titre de patente",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Carte de contribuable",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge sur demande",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Certificat d'imposition"
+    ],
+    "cout_total": "Coût de la procédure CFA 2,000",
+    "cout_details": "Coût de la procédure CFA 2,000 Détails du coût CFA 2,000 pour les timbres fiscaux à apposer sur la demande et sur la feuille de papier vierge devant servir à imprimer le document",
+    "duree_min": "1 j",
+    "duree_max": "2 j",
+    "duree_raw": "min max Durée totale: 1 j 2 j dont: Files d'attente (cumul): 25mn 45mn Temps au guichet: 40mn 55mn Attente entre les étapes (cumul): 1 j 2 j",
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/21/15?l=fr",
+    "date_scraping": "2026-03-30T00:10:57.367Z"
+  },
+  {
+    "procedure_id": "22_16",
+    "titre": "Obtention du bordereau de situation fiscale",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 3,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Apposition du timbre fiscal sur la demande et sur une feuille de papier vierge",
+        "href": "https://douala.eregulations.org/procedure/22/16/step/74?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Dépôt du dossier d'obtention du bordereau de situation fiscale",
+        "href": "https://douala.eregulations.org/procedure/22/16/step/75?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Retrait du bordereau de situation fiscale",
+        "href": "https://douala.eregulations.org/procedure/22/16/step/76?l=fr"
+      }
+    ],
+    "nb_documents": 7,
+    "documents_requis": [
+      {
+        "nom": "Demande de bordereau de situation fiscale",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Feuille de papier vierge format A4",
+        "obligatoire": 1
+      },
+      {
+        "nom": "demande de bordereau de situation fiscale - timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Papier vierge format A4",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Titre de patente",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Carte de contribuable",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande de bordereau de situation fiscale portant décharge",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Bordereau de situation fiscale"
+    ],
+    "cout_total": "Coût de la procédure CFA 2,000",
+    "cout_details": "Coût de la procédure CFA 2,000 Détails du coût CFA 2,000 pour le timbre fiscal à apposer sur la demande de bordereau de situation fiscale et sur la feuille de papier vierge",
+    "duree_min": "1 j",
+    "duree_max": "2 j",
+    "duree_raw": "min max Durée totale: 1 j 2 j dont: Files d'attente (cumul): 15mn 30mn Temps au guichet: 35mn 50mn Attente entre les étapes (cumul): 1 j 2 j",
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/22/16?l=fr",
+    "date_scraping": "2026-03-30T00:11:03.142Z"
+  },
+  {
+    "procedure_id": "29_22",
+    "titre": "L'Impôt libératoire",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 6,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Obtention des imprimés de demande de l'impôt libératoire",
+        "href": "https://douala.eregulations.org/procedure/29/22/step/60?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Apposition du timbre fiscal sur la demande de l'impôt libératoire",
+        "href": "https://douala.eregulations.org/procedure/29/22/step/61?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Dépôt du dossier de l'mpôt l'ibératoire",
+        "href": "https://douala.eregulations.org/procedure/29/22/step/56?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Obtention du bulletin d'émission de l'impôt libératoire",
+        "href": "https://douala.eregulations.org/procedure/29/22/step/57?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Paiement de l'impôt libératoire",
+        "href": "https://douala.eregulations.org/procedure/29/22/step/58?l=fr"
+      },
+      {
+        "numero": 6,
+        "titre": "Retrait de la quittance de l'impôt libératoire",
+        "href": "https://douala.eregulations.org/procedure/29/22/step/59?l=fr"
+      }
+    ],
+    "nb_documents": 11,
+    "documents_requis": [
+      {
+        "nom": "Imprimé de demande de l'impôt libératoire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande de l'impôt libératoire timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Impôt libératoire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Carte de contribuable",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pièce d'identité",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Plan de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Imprimé du plan de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Imprimé de l'attestation de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Imprimé du rapport de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Accusé de réception",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Bulletin d'émission de l'impôt libératoire",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Quittance de l'impôt libératoire"
+    ],
+    "cout_total": "Coût de la procédure CFA 1,000",
+    "cout_details": "Coût de la procédure CFA 1,000 Détails du coût CFA 1,000 pour le timbre fiscal à apposer sur la demande de l'impôt libératoire",
+    "duree_min": "1 j",
+    "duree_max": "2 j",
+    "duree_raw": "min max Durée totale: 1 j 2 j dont: Files d'attente (cumul): 30mn 55mn Temps au guichet: 30mn 35mn Attente entre les étapes (cumul): 0 j 2 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/29/22?l=fr",
+    "date_scraping": "2026-03-30T00:11:09.445Z"
+  },
+  {
+    "procedure_id": "32_30",
+    "titre": "L'Impôt sur le revenu des personnes physiques (IRPP)",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 3,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Paiement de l'impôt à la caisse du CDI",
+        "href": "https://douala.eregulations.org/procedure/32/30/step/154?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Dépôt de la déclaration chez le gestionnaire de portefeuille",
+        "href": "https://douala.eregulations.org/procedure/32/30/step/158?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Retrait de la quittance",
+        "href": "https://douala.eregulations.org/procedure/32/30/step/156?l=fr"
+      }
+    ],
+    "nb_documents": 3,
+    "documents_requis": [
+      {
+        "nom": "Déclaration de l'impôt",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration portant la décharge de la caisse du CDI",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration d'impôt signée par le gestionnaire du portefeuille",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Quittance"
+    ],
+    "cout_total": null,
+    "cout_details": "Procédure gratuite",
+    "duree_min": "2 j",
+    "duree_max": "7 j",
+    "duree_raw": "min max Durée totale: 2 j 7 j dont: Files d'attente (cumul): 15mn 30mn Temps au guichet: 20mn 25mn Attente entre les étapes (cumul): 2 j 7 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/32/30?l=fr",
+    "date_scraping": "2026-03-30T00:11:16.942Z"
+  },
+  {
+    "procedure_id": "33_31",
+    "titre": "L'Impôt sur les sociétés (IS)",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 3,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Paiement de l'impôt à la caisse du CDI",
+        "href": "https://douala.eregulations.org/procedure/33/31/step/159?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Dépôt de la déclaration chez le gestionnaire de portefeuille",
+        "href": "https://douala.eregulations.org/procedure/33/31/step/160?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Retrait de la quittance",
+        "href": "https://douala.eregulations.org/procedure/33/31/step/161?l=fr"
+      }
+    ],
+    "nb_documents": 3,
+    "documents_requis": [
+      {
+        "nom": "Déclaration de l'impôt",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration portant la décharge de la caisse du CDI",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration d'impôt signée par le gestionnaire du portefeuille",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Quittance"
+    ],
+    "cout_total": null,
+    "cout_details": "Procédure gratuite",
+    "duree_min": "2 j",
+    "duree_max": "7 j",
+    "duree_raw": "min max Durée totale: 2 j 7 j dont: Files d'attente (cumul): 15mn 30mn Temps au guichet: 20mn 25mn Attente entre les étapes (cumul): 2 j 7 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/33/31?l=fr",
+    "date_scraping": "2026-03-30T00:11:23.925Z"
+  },
+  {
+    "procedure_id": "34_32",
+    "titre": "L'Impôt annuel sur le revenu net réel",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 3,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Paiement du solde d'impôt",
+        "href": "https://douala.eregulations.org/procedure/34/32/step/162?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Dépôt de la déclaration chez le gestionnaire de portefeuille",
+        "href": "https://douala.eregulations.org/procedure/34/32/step/163?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Retrait de la quittance",
+        "href": "https://douala.eregulations.org/procedure/34/32/step/164?l=fr"
+      }
+    ],
+    "nb_documents": 3,
+    "documents_requis": [
+      {
+        "nom": "Déclaration de l'impôt",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration portant la décharge de la caisse du CDI",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration d'impôt signée par le gestionnaire du portefeuille",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Quittance"
+    ],
+    "cout_total": null,
+    "cout_details": "Procédure gratuite",
+    "duree_min": "2 j",
+    "duree_max": "7 j",
+    "duree_raw": "min max Durée totale: 2 j 7 j dont: Files d'attente (cumul): 15mn 30mn Temps au guichet: 20mn 25mn Attente entre les étapes (cumul): 2 j 7 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/34/32?l=fr",
+    "date_scraping": "2026-03-30T00:11:29.276Z"
+  },
+  {
+    "procedure_id": "35_33",
+    "titre": "La patente",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 4,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Dépôt de l'ordre de virement à la banque",
+        "href": "https://douala.eregulations.org/procedure/35/33/step/172?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Apposition du timbre fiscal sur la demande",
+        "href": "https://douala.eregulations.org/procedure/35/33/step/176?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Dépôt de la demande d'obtention de la patente",
+        "href": "https://douala.eregulations.org/procedure/35/33/step/177?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Retrait du titre de patente et de la quittance",
+        "href": "https://douala.eregulations.org/procedure/35/33/step/178?l=fr"
+      }
+    ],
+    "nb_documents": 12,
+    "documents_requis": [
+      {
+        "nom": "Ordre de virement impôts",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande d'obtention de la patente",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande de la patente timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Statuts enregistrés de la société mère le cas échéant",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Carte de contribuable",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Attestation de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Plan de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Contrat de bail",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Registre de commerce",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Attestation de domiciliation bancaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge de la banque",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge de la demande de patente",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Quittance",
+      "Titre de patente"
+    ],
+    "cout_total": "Coût de la procédure CFA 1,000",
+    "cout_details": "Coût de la procédure CFA 1,000 Détails du coût CFA 1,000 pour le timbre fiscal apposé sur la demande de la patente",
+    "duree_min": "5 j",
+    "duree_max": "7 j",
+    "duree_raw": "min max Durée totale: 5 j 7 j dont: Files d'attente (cumul): 20mn 45mn Temps au guichet: 20mn 20mn Attente entre les étapes (cumul): 5 j 7 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/35/33?l=fr",
+    "date_scraping": "2026-03-30T00:11:34.708Z"
+  },
+  {
+    "procedure_id": "40_34",
+    "titre": "La taxe sur la propriété foncière (TPF)",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 4,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Obtention du formulaire de déclaration de la taxe foncière",
+        "href": "https://douala.eregulations.org/procedure/40/34/step/168?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Dépôt de la demande de la taxe foncière",
+        "href": "https://douala.eregulations.org/procedure/40/34/step/167?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Paiement de la taxe foncière",
+        "href": "https://douala.eregulations.org/procedure/40/34/step/169?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Retrait de la quittance",
+        "href": "https://douala.eregulations.org/procedure/40/34/step/171?l=fr"
+      }
+    ],
+    "nb_documents": 6,
+    "documents_requis": [
+      {
+        "nom": "déclaration de la taxe foncière",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Titre foncier",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Plan de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Quittance de la taxe foncière",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge du bureau de la taxe foncière",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration portant la décharge de la caisse",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Quittance"
+    ],
+    "cout_total": null,
+    "cout_details": "Procédure gratuite",
+    "duree_min": "1 j",
+    "duree_max": "1 j",
+    "duree_raw": "min max Durée totale: 1 j 1 j dont: Files d'attente (cumul): 15mn 25mn Temps au guichet: 20mn 25mn",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/40/34?l=fr",
+    "date_scraping": "2026-03-30T00:11:42.043Z"
+  },
+  {
+    "procedure_id": "42_35",
+    "titre": "L'Impôt sur le revenu des personnes physiques (IRPP)",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 3,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Dépôt de l'ordre de virement à la banque",
+        "href": "https://douala.eregulations.org/procedure/42/35/step/121?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Dépôt de la déclaration et de la copie du virement au CIME",
+        "href": "https://douala.eregulations.org/procedure/42/35/step/120?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Retrait de la quittance",
+        "href": "https://douala.eregulations.org/procedure/42/35/step/123?l=fr"
+      }
+    ],
+    "nb_documents": 4,
+    "documents_requis": [
+      {
+        "nom": "Ordre de virement impôts",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge de la banque",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration de l'impôt",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge du CIME",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Quittance"
+    ],
+    "cout_total": null,
+    "cout_details": "Procédure gratuite",
+    "duree_min": "5 j",
+    "duree_max": "7 j",
+    "duree_raw": "min max Durée totale: 5 j 7 j dont: Files d'attente (cumul): 15mn 35mn Temps au guichet: 15mn 15mn Attente entre les étapes (cumul): 5 j 7 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/42/35?l=fr",
+    "date_scraping": "2026-03-30T00:11:50.027Z"
+  },
+  {
+    "procedure_id": "43_36",
+    "titre": "L'Impôt sur les sociétés (IS)",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 3,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Dépôt de l'ordre de virement à la banque",
+        "href": "https://douala.eregulations.org/procedure/43/36/step/124?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Dépôt de la déclaration et de la copie du virement au CIME",
+        "href": "https://douala.eregulations.org/procedure/43/36/step/125?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Retrait de la quittance",
+        "href": "https://douala.eregulations.org/procedure/43/36/step/126?l=fr"
+      }
+    ],
+    "nb_documents": 4,
+    "documents_requis": [
+      {
+        "nom": "Ordre de virement impôts",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration de l'impôt",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge de la banque",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge du CIME",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Quittance"
+    ],
+    "cout_total": null,
+    "cout_details": "Procédure gratuite",
+    "duree_min": "5 j",
+    "duree_max": "7 j",
+    "duree_raw": "min max Durée totale: 5 j 7 j dont: Files d'attente (cumul): 15mn 35mn Temps au guichet: 15mn 15mn Attente entre les étapes (cumul): 5 j 7 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/43/36?l=fr",
+    "date_scraping": "2026-03-30T00:11:57.861Z"
+  },
+  {
+    "procedure_id": "44_37",
+    "titre": "La taxe sur la valeur ajoutée (TVA)",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 3,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Dépôt de l'ordre de virement à la banque",
+        "href": "https://douala.eregulations.org/procedure/44/37/step/127?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Dépôt de la déclaration et de la copie du virement au CIME",
+        "href": "https://douala.eregulations.org/procedure/44/37/step/128?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Retrait de la quittance",
+        "href": "https://douala.eregulations.org/procedure/44/37/step/130?l=fr"
+      }
+    ],
+    "nb_documents": 4,
+    "documents_requis": [
+      {
+        "nom": "Ordre de virement impôts",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration de l'impôt",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge de la banque",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge du CIME",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Quittance"
+    ],
+    "cout_total": null,
+    "cout_details": "Procédure gratuite",
+    "duree_min": "5 j",
+    "duree_max": "7 j",
+    "duree_raw": "min max Durée totale: 5 j 7 j dont: Files d'attente (cumul): 15mn 35mn Temps au guichet: 15mn 15mn Attente entre les étapes (cumul): 5 j 7 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/44/37?l=fr",
+    "date_scraping": "2026-03-30T00:12:05.163Z"
+  },
+  {
+    "procedure_id": "38_25",
+    "titre": "L'Impôt annuel sur le revenu net réel",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 3,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Dépôt de l'ordre de virement à la banque",
+        "href": "https://douala.eregulations.org/procedure/38/25/step/149?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Dépôt de la déclaration et de la copie du virement au CIME",
+        "href": "https://douala.eregulations.org/procedure/38/25/step/150?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Retrait de la quittance",
+        "href": "https://douala.eregulations.org/procedure/38/25/step/151?l=fr"
+      }
+    ],
+    "nb_documents": 4,
+    "documents_requis": [
+      {
+        "nom": "Ordre de virement impôts",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration de l'impôt",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge de la banque",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge du CIME",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Quittance"
+    ],
+    "cout_total": null,
+    "cout_details": "Procédure gratuite",
+    "duree_min": "5 j",
+    "duree_max": "7 j",
+    "duree_raw": "min max Durée totale: 5 j 7 j dont: Files d'attente (cumul): 15mn 35mn Temps au guichet: 15mn 15mn Attente entre les étapes (cumul): 5 j 7 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/38/25?l=fr",
+    "date_scraping": "2026-03-30T00:12:12.061Z"
+  },
+  {
+    "procedure_id": "39_26",
+    "titre": "La patente",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 4,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Dépôt de l'ordre de virement à la banque",
+        "href": "https://douala.eregulations.org/procedure/39/26/step/144?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Apposition du timbre fiscal sur la demande",
+        "href": "https://douala.eregulations.org/procedure/39/26/step/153?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Dépôt de la demande d'obtention de la patente",
+        "href": "https://douala.eregulations.org/procedure/39/26/step/145?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Retrait du titre de patente et de la quittance",
+        "href": "https://douala.eregulations.org/procedure/39/26/step/146?l=fr"
+      }
+    ],
+    "nb_documents": 12,
+    "documents_requis": [
+      {
+        "nom": "Ordre de virement impôts",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande d'obtention de la patente",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande de la patente timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Statuts enregistrés de la société mère le cas échéant",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Carte de contribuable",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Attestation de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Plan de localisation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Contrat de bail",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Registre de commerce",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Attestation de domiciliation bancaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Copie de l'ordre de virement bancaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge de la demande de patente",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Quittance",
+      "Titre de patente"
+    ],
+    "cout_total": "Coût de la procédure CFA 1,000",
+    "cout_details": "Coût de la procédure CFA 1,000 Détails du coût CFA 1,000 pour le timbre fiscal apposé sur la demande de la patente",
+    "duree_min": "5 j",
+    "duree_max": "7 j",
+    "duree_raw": "min max Durée totale: 5 j 7 j dont: Files d'attente (cumul): 20mn 45mn Temps au guichet: 20mn 20mn Attente entre les étapes (cumul): 5 j 7 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/39/26?l=fr",
+    "date_scraping": "2026-03-30T00:12:18.881Z"
+  },
+  {
+    "procedure_id": "41_27",
+    "titre": "La taxe sur la propriété foncière (TPF)",
+    "domaine": "Paiement des impôts",
+    "nb_etapes": 4,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Dépôt de l'ordre de virement à la banque",
+        "href": "https://douala.eregulations.org/procedure/41/27/step/137?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Obtention du formulaire de déclaration de la taxe sur la propriété foncière",
+        "href": "https://douala.eregulations.org/procedure/41/27/step/141?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Dépôt de la déclaration et de la copie du virement au CIME",
+        "href": "https://douala.eregulations.org/procedure/41/27/step/138?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Retrait de la quittance",
+        "href": "https://douala.eregulations.org/procedure/41/27/step/139?l=fr"
+      }
+    ],
+    "nb_documents": 4,
+    "documents_requis": [
+      {
+        "nom": "Ordre de virement impôts",
+        "obligatoire": 1
+      },
+      {
+        "nom": "déclaration de la taxe foncière",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge de la banque",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge du CIME",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Quittance"
+    ],
+    "cout_total": null,
+    "cout_details": "Procédure gratuite",
+    "duree_min": "5 j",
+    "duree_max": "7 j",
+    "duree_raw": "min max Durée totale: 5 j 7 j dont: Files d'attente (cumul): 20mn 45mn Temps au guichet: 20mn 20mn Attente entre les étapes (cumul): 5 j 7 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/41/27?l=fr",
+    "date_scraping": "2026-03-30T00:12:26.222Z"
+  },
+  {
+    "procedure_id": "54_46",
+    "titre": "Obtention du plan de masse et de situation",
+    "domaine": "Permis de construire",
+    "nb_etapes": 10,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Obtention du formulaire de demande de plan",
+        "href": "https://douala.eregulations.org/procedure/54/46/step/413?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Apposition du timbre fiscal sur la demande d'obtention du plan de masse",
+        "href": "https://douala.eregulations.org/procedure/54/46/step/129?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Dépôt du dossier d'obtention de plans",
+        "href": "https://douala.eregulations.org/procedure/54/46/step/131?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Obtention de l'ordre de recette de paiement des frais cadastraux",
+        "href": "https://douala.eregulations.org/procedure/54/46/step/132?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Paiement des frais cadastraux",
+        "href": "https://douala.eregulations.org/procedure/54/46/step/133?l=fr"
+      },
+      {
+        "numero": 6,
+        "titre": "Dépôt de la quittance de versement et descente avec le géomètre",
+        "href": "https://douala.eregulations.org/procedure/54/46/step/143?l=fr"
+      },
+      {
+        "numero": 7,
+        "titre": "Retrait des plans élaborés par le géomètre",
+        "href": "https://douala.eregulations.org/procedure/54/46/step/135?l=fr"
+      },
+      {
+        "numero": 8,
+        "titre": "Apposition des timbres fiscaux sur les plans de masse",
+        "href": "https://douala.eregulations.org/procedure/54/46/step/136?l=fr"
+      },
+      {
+        "numero": 9,
+        "titre": "Dépôt des plans timbrés pour signature",
+        "href": "https://douala.eregulations.org/procedure/54/46/step/147?l=fr"
+      },
+      {
+        "numero": 10,
+        "titre": "Retrait des plans signés",
+        "href": "https://douala.eregulations.org/procedure/54/46/step/148?l=fr"
+      }
+    ],
+    "nb_documents": 9,
+    "documents_requis": [
+      {
+        "nom": "Formulaire de demande de plan",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Titre foncier",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pièce d'identité",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge sur copie de la demande",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Etat de cession des frais cadastraux",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Quittance",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Plan de masse et de situation timbré",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande d'obtention de plan de masse et de situation timbré",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Plans signés"
+    ],
+    "cout_total": "Le coût total de la procédure est estimé à CFA 37,250",
+    "cout_details": "Le coût total de la procédure est estimé à CFA 37,250 changer les valeurs en fonction de vôtre situation Détails du coût Calculer les coûts CFA 1,000 pour le timbre fiscal à apposer sur la demande de plan CFA 27,500 pour l'obtention des plans cadastraux 10 % - CFA 2,750 de majoration du montant des frais cadastraux 27,500 CFA 6,000 de timbres fiscaux à apposer sur les plans",
+    "duree_min": "3 j",
+    "duree_max": "5 j",
+    "duree_raw": "min max Durée totale: 3 j 5 j dont: Files d'attente (cumul): 55mn 1h. 40mn Temps au guichet: 2h. 20mn 2h. 15mn Attente entre les étapes (cumul): 3 j 5 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/54/46?l=fr",
+    "date_scraping": "2026-03-30T00:12:33.587Z"
+  },
+  {
+    "procedure_id": "56_47",
+    "titre": "Obtention du certificat de propriété",
+    "domaine": "Permis de construire",
+    "nb_etapes": 8,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Obtention du formulaire de demande de certificat de propriété",
+        "href": "https://douala.eregulations.org/procedure/56/47/step/208?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Apposition du timbre sur la demande",
+        "href": "https://douala.eregulations.org/procedure/56/47/step/188?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Obtention de l'ordre de versement des frais de certificat de propriété",
+        "href": "https://douala.eregulations.org/procedure/56/47/step/190?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Obtention de la fiche de recette",
+        "href": "https://douala.eregulations.org/procedure/56/47/step/192?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Paiement des frais du certificat de propriété",
+        "href": "https://douala.eregulations.org/procedure/56/47/step/189?l=fr"
+      },
+      {
+        "numero": 6,
+        "titre": "Retrait de la quittance du certificat de propriété",
+        "href": "https://douala.eregulations.org/procedure/56/47/step/191?l=fr"
+      },
+      {
+        "numero": 7,
+        "titre": "Dépôt du dossier d'obtention du certificat de propriété",
+        "href": "https://douala.eregulations.org/procedure/56/47/step/193?l=fr"
+      },
+      {
+        "numero": 8,
+        "titre": "Retrait du certificat de propriété",
+        "href": "https://douala.eregulations.org/procedure/56/47/step/194?l=fr"
+      }
+    ],
+    "nb_documents": 8,
+    "documents_requis": [
+      {
+        "nom": "Demande de certificat de propriété",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande de certificat de propriété timbrée (x 2)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Ordre de versement des frais de certificat de propriété (x 2)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Fiche de recette des frais de certificat de propriété",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Ordre de versement des frais de certificat de propriété",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Quittance du certificat de propriété",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pièce d'identité",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Récépissé de dépôt du dossier du certificat de propriété",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Certificat de propriété"
+    ],
+    "cout_total": "Coût de la procédure CFA 4,000",
+    "cout_details": "Coût de la procédure CFA 4,000 Détails du coût CFA 1,000 pour le timbre fiscal à apposer sur la demande de certificat de propriété CFA 3,000 de frais de certificat de propriété pour les personnes physiques",
+    "duree_min": "2 j",
+    "duree_max": "5 j",
+    "duree_raw": "min max Durée totale: 2 j 5 j dont: Files d'attente (cumul): 45mn 1h. 35mn Temps au guichet: 45mn 55mn Attente entre les étapes (cumul): 2 j 5 j",
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/56/47?l=fr",
+    "date_scraping": "2026-03-30T00:12:40.929Z"
+  },
+  {
+    "procedure_id": "57_48",
+    "titre": "Obtention du certificat d'urbanisme",
+    "domaine": "Permis de construire",
+    "nb_etapes": 8,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Apposition du timbre fiscal sur la demande de certificat d'urbanisme",
+        "href": "https://douala.eregulations.org/procedure/57/48/step/195?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Achat des timbres communaux",
+        "href": "https://douala.eregulations.org/procedure/57/48/step/196?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Obtention de l'avis d'émission d'un ordre de recette",
+        "href": "https://douala.eregulations.org/procedure/57/48/step/209?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Obtention de la fiche de recette",
+        "href": "https://douala.eregulations.org/procedure/57/48/step/211?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Paiement des frais du certificat d'urbanisme",
+        "href": "https://douala.eregulations.org/procedure/57/48/step/197?l=fr"
+      },
+      {
+        "numero": 6,
+        "titre": "Retrait de la quittance du certificat d'urbanisme",
+        "href": "https://douala.eregulations.org/procedure/57/48/step/205?l=fr"
+      },
+      {
+        "numero": 7,
+        "titre": "Dépôt du dossier d'obtention du certificat d'urbanisme",
+        "href": "https://douala.eregulations.org/procedure/57/48/step/198?l=fr"
+      },
+      {
+        "numero": 8,
+        "titre": "Retrait du Certificat d'urbanisme et d'accessibilité",
+        "href": "https://douala.eregulations.org/procedure/57/48/step/200?l=fr"
+      }
+    ],
+    "nb_documents": 8,
+    "documents_requis": [
+      {
+        "nom": "Demande de certificat d'urbanisme",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande de certificat d'urbanisme timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Avis d'émission d'un orde de recette des frais de certificat d'urbanisme (x 2)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Fiche de recette - portant la mention \"payé\" (x 2)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Certificat de propriété",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Plan de masse et de situation timbré",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Quittance du certifiat d'urbanisme",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Récépissé de dépôt du dossier d'obtention du certificat d'urbanisme",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Certificat d'urbanisme"
+    ],
+    "cout_total": "Coût de la procédure CFA 16,200",
+    "cout_details": "Coût de la procédure CFA 16,200 Détails du coût CFA 1,000 pour le timbre fiscal à apposer sur la demande de certificat d’urbanisme et d'accessibilité CFA 200 pour le timbre communal à apposer sur la demande du certificat d'urbanisme CFA 15,000 Pour les frais de certificat d'urbanisme",
+    "duree_min": "5 j",
+    "duree_max": "16 j",
+    "duree_raw": "min max Durée totale: 5 j 16 j dont: Files d'attente (cumul): 40mn 1h. 25mn Temps au guichet: 45mn 1h. 5mn Attente entre les étapes (cumul): 5 j 16 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/57/48?l=fr",
+    "date_scraping": "2026-03-30T00:12:48.408Z"
+  },
+  {
+    "procedure_id": "58_49",
+    "titre": "Dépôt du dossier et paiement des frais de permis de construire",
+    "domaine": "Permis de construire",
+    "nb_etapes": 7,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Apposition du timbre fiscal sur la demande de permis de construire",
+        "href": "https://douala.eregulations.org/procedure/58/49/step/201?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Obtention de l'avis d'émission d'un ordre de recette",
+        "href": "https://douala.eregulations.org/procedure/58/49/step/213?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Obtention de la fiche de recette",
+        "href": "https://douala.eregulations.org/procedure/58/49/step/215?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Paiement des frais de permis de construire",
+        "href": "https://douala.eregulations.org/procedure/58/49/step/214?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Retrait de la quittance du permis de construire",
+        "href": "https://douala.eregulations.org/procedure/58/49/step/216?l=fr"
+      },
+      {
+        "numero": 6,
+        "titre": "Dépôt de la demande de permis de construire",
+        "href": "https://douala.eregulations.org/procedure/58/49/step/212?l=fr"
+      },
+      {
+        "numero": 7,
+        "titre": "Retrait du permis de construire",
+        "href": "https://douala.eregulations.org/procedure/58/49/step/206?l=fr"
+      }
+    ],
+    "nb_documents": 10,
+    "documents_requis": [
+      {
+        "nom": "Demande de permis de construire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande de permis de construire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Avis d'émission d'un ordre de recette des frais de permis de construire (x 2)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Fiche de recette - portant la mention \"payé\"",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Certificat d'urbanisme",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Certificat de propriété",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Plan de masse et de situation timbré",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Devis estimatif de la construction",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Quittance du permis de construire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Photocopie certifiée de la quittance de permis de construire",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Permis de construire"
+    ],
+    "cout_total": "Le coût total de la procédure est estimé à CFA 1,000",
+    "cout_details": "Le coût total de la procédure est estimé à CFA 1,000 changer les valeurs en fonction de vôtre situation Détails du coût Calculer les coûts CFA 1,000 pour le timbre fiscal à apposer sur la demande de permis de construire 1 % - CFA 0 du montant du devis estimatif de la construction 0",
+    "duree_min": "15 j",
+    "duree_max": "30 j",
+    "duree_raw": "min max Durée totale: 15 j 30 j dont: Files d'attente (cumul): 35mn 1h. 25mn Temps au guichet: 40mn 1h. Attente entre les étapes (cumul): 15 j 30 j",
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/58/49?l=fr",
+    "date_scraping": "2026-03-30T00:12:55.981Z"
+  },
+  {
+    "procedure_id": "64_50",
+    "titre": "Obtention d'une parcelle sur le domaine privé de l'Etat",
+    "domaine": "Transfert de propriété",
+    "nb_etapes": 17,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Apposition du timbre fiscal sur la copie de la carte nationale d'identité",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/245?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Dépôt de la Carte Nationale d'Identité",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/246?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Retrait de la Carte Nationalité d'Identité Certifiée",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/247?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Obtention du formulaire de demande de vente de gré à gré au secrétariat du service départemental des Domaines du Wouri",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/230?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Apposition du timbre fiscal sur le formulaire de vente de gré à gré",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/248?l=fr"
+      },
+      {
+        "numero": 6,
+        "titre": "Dépôt de la demande d'acquisition d'un lot domanial par vente de gré à gré",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/288?l=fr"
+      },
+      {
+        "numero": 7,
+        "titre": "Obtention de la décision ministérielle autorisant la vente de gré à gré",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/289?l=fr"
+      },
+      {
+        "numero": 8,
+        "titre": "Apposition du timbre fiscal sur la decision ministérielle",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/290?l=fr"
+      },
+      {
+        "numero": 9,
+        "titre": "Obtention du bulletin d'émission de paiement des droits d'enregistrement",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/291?l=fr"
+      },
+      {
+        "numero": 10,
+        "titre": "Paiement des droits d'enregistrement de la décision ministérielle",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/292?l=fr"
+      },
+      {
+        "numero": 11,
+        "titre": "Dépôt de la quittance à la cellule d'enregistrement",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/293?l=fr"
+      },
+      {
+        "numero": 12,
+        "titre": "Retrait de la décision ministérielle enregistrée",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/303?l=fr"
+      },
+      {
+        "numero": 13,
+        "titre": "Obtention de l'ordre de versement de la redevance foncière",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/304?l=fr"
+      },
+      {
+        "numero": 14,
+        "titre": "Obtention de la fiche de recette",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/312?l=fr"
+      },
+      {
+        "numero": 15,
+        "titre": "Paiement de la redevance foncière",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/305?l=fr"
+      },
+      {
+        "numero": 16,
+        "titre": "Dépôt du dossier d'obtention du titre foncier et des frais de timbres",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/306?l=fr"
+      },
+      {
+        "numero": 17,
+        "titre": "Retrait du titre foncier",
+        "href": "https://douala.eregulations.org/procedure/64/50/step/301?l=fr"
+      }
+    ],
+    "nb_documents": 13,
+    "documents_requis": [
+      {
+        "nom": "Pièce d'identité",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pièce d'identité (x 2)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Formulaire de demande de gré à gré",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Formulaire de demande d'acquisition d'une parcelle par voie de gré à gré",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Statuts enregistrés de la société mère le cas échéant",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Accusé de réception d'une demande d'acquisition d'une parcelle par voie de gré à gré",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Arrêté ministériel portant autorisantion d'une vente par voie de gré à gré (x 2)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Bulletin d'émission",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Arrêté ministériel enregistré",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Ordre de versement de la redevance foncière",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Fiche de recette",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande de transformation de l'arrêté ministériel en titre foncier et dépôt des frais de timbres",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Récepissé de dépôt",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [],
+    "cout_total": "Le coût total de la procédure est estimé à CFA 3,000",
+    "cout_details": "Le coût total de la procédure est estimé à CFA 3,000 changer les valeurs en fonction de vôtre situation Détails du coût Calculer les coûts -1 1,000 pour le timbre fiscal à apposer sur la copie de la carte nationale d'identité -1 1,000 pour le timbre fiscal à apposer sur le formulaire de demande de gré à gré -1 1,000 Pour le tmbre fiscal à apposer sur l'Arrêté ministériel autorisant la vente 0.1 % - CFA 0 Les frais de redevance foncière sont généralement sont mentionnnés sur la décision ministérielle autorisant l'attribution par voie de gré à gré et sont calculés sur la base du prix appliqués dans la localité concernée 0 -1 0 Le montant à payer porté sur la décision ministérielle autorisant la vente par voie de gré à gré et reporté sur l'odre de versement, est exécuté au moment du paiement.",
+    "duree_min": "21 j",
+    "duree_max": "27 j",
+    "duree_raw": "min max Durée totale: 21 j 27 j dont: Files d'attente (cumul): 1h. 20mn 2h. 20mn Temps au guichet: 1h. 55mn 3h. 15mn Attente entre les étapes (cumul): 21 j 27 j",
+    "bases_legales": [
+      "Base légale Ces textes de loi justifient l'existence et les modalités de la procédure."
+    ],
+    "url": "https://douala.eregulations.org/procedure/64/50?l=fr",
+    "date_scraping": "2026-03-30T00:13:03.365Z"
+  },
+  {
+    "procedure_id": "81_4",
+    "titre": "Acquérir un terrain privé d'un particulier",
+    "domaine": "Transfert de propriété",
+    "nb_etapes": 0,
+    "etapes": [],
+    "nb_documents": 0,
+    "documents_requis": [],
+    "institutions": [],
+    "resultats": [],
+    "cout_total": null,
+    "cout_details": "Procédure gratuite",
+    "duree_min": null,
+    "duree_max": null,
+    "duree_raw": null,
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/81/4?l=fr",
+    "date_scraping": "2026-03-30T00:13:08.496Z"
+  },
+  {
+    "procedure_id": "82_4",
+    "titre": "Obtention d'une concession sur le domaine national",
+    "domaine": "Transfert de propriété",
+    "nb_etapes": 0,
+    "etapes": [],
+    "nb_documents": 0,
+    "documents_requis": [],
+    "institutions": [],
+    "resultats": [],
+    "cout_total": null,
+    "cout_details": "Procédure gratuite",
+    "duree_min": null,
+    "duree_max": null,
+    "duree_raw": null,
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/82/4?l=fr",
+    "date_scraping": "2026-03-30T00:13:15.707Z"
+  },
+  {
+    "procedure_id": "63_57",
+    "titre": "Inscription au fichier des importateurs",
+    "domaine": "Commerce transfrontalier",
+    "nb_etapes": 5,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Apposition des timbres fiscaux sur les documents",
+        "href": "https://douala.eregulations.org/procedure/63/57/step/233?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Obtention d'une copie certifiée de la carte de contribuable",
+        "href": "https://douala.eregulations.org/procedure/63/57/step/235?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Obtention d'une copie certifiée du registre de commerce",
+        "href": "https://douala.eregulations.org/procedure/63/57/step/236?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Dépôt du dossier et paiement des frais d'inscription",
+        "href": "https://douala.eregulations.org/procedure/63/57/step/237?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Retrait de l'attestation d'inscription au fochier des importateurs",
+        "href": "https://douala.eregulations.org/procedure/63/57/step/240?l=fr"
+      }
+    ],
+    "nb_documents": 10,
+    "documents_requis": [
+      {
+        "nom": "Demande d'inscription au fichier des importateurs",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Carte de contribuable",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Registre de commerce",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Copie de la cert de contribuable - timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Copie du registre de commerce - timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande d'inscription au fichier des importateurs - timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Copie certifiée de la carte de contribuable",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Copie certifiée du registre de commerce",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Titre de patente",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Décharge",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Attestation d'inscription au fichier des importateurs"
+    ],
+    "cout_total": "Coût de la procédure CFA 28,000",
+    "cout_details": "Coût de la procédure CFA 28,000 Détails du coût CFA 3,000 pour les timbres fiscaux à apposer sur la demande d'inscription au fichier des importateurs, ainsi que les copies du registre de commerce et de la carte de contribuable CFA 15,000 des frais d'inscription CFA 10,000 des frais du conseil national des chargeurs du Cameroun",
+    "duree_min": "1 j",
+    "duree_max": "1 j",
+    "duree_raw": "min max Durée totale: 1 j 1 j dont: Files d'attente (cumul): 20mn 50mn Temps au guichet: 40mn 1h. 30mn Attente entre les étapes (cumul): 0 j 1 j",
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/63/57?l=fr",
+    "date_scraping": "2026-03-30T00:13:21.206Z"
+  },
+  {
+    "procedure_id": "83_59",
+    "titre": "Obtention de la déclaration d'importation",
+    "domaine": "Commerce transfrontalier",
+    "nb_etapes": 4,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Demande de chèque certifié",
+        "href": "https://douala.eregulations.org/procedure/83/59/step/389?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Retrait du chèque certifié",
+        "href": "https://douala.eregulations.org/procedure/83/59/step/390?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Dépôt de la demande de déclaration d'importation",
+        "href": "https://douala.eregulations.org/procedure/83/59/step/386?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Retrait de la déclaration d'importation",
+        "href": "https://douala.eregulations.org/procedure/83/59/step/391?l=fr"
+      }
+    ],
+    "nb_documents": 6,
+    "documents_requis": [
+      {
+        "nom": "Demande de chèque certifié",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande de déclaration d'importation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Chèque certifié",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Carte de contribuable",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Attestation d'inscription au fichier des importateurs",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Facture proforma",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Déclaration d'importation"
+    ],
+    "cout_total": "Coût de la procédure CFA 1,000",
+    "cout_details": "Coût de la procédure CFA 1,000 Détails du coût CFA 1,000 pour les frais de certification de chèque",
+    "duree_min": "1 j",
+    "duree_max": "1 j",
+    "duree_raw": "min max Durée totale: 1 j 1 j dont: Files d'attente (cumul): 15mn 30mn Temps au guichet: 20mn 25mn Attente entre les étapes (cumul): 0 j 1 j",
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/83/59?l=fr",
+    "date_scraping": "2026-03-30T00:13:27.969Z"
+  },
+  {
+    "procedure_id": "74_62",
+    "titre": "Domiciliation de l'importation dans une banque",
+    "domaine": "Commerce transfrontalier",
+    "nb_etapes": 1,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Obtention de la domiciliation de l'importation",
+        "href": "https://douala.eregulations.org/procedure/74/62/step/287?l=fr"
+      }
+    ],
+    "nb_documents": 2,
+    "documents_requis": [
+      {
+        "nom": "Facture proforma",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration d'importation",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Domiciliation bancaire"
+    ],
+    "cout_total": "Coût de la procédure CFA 11,090",
+    "cout_details": "Coût de la procédure CFA 11,090 Détails du coût CFA 11,090 les frais bancaires de domiciliation d'importation",
+    "duree_min": "1 j",
+    "duree_max": "1 j",
+    "duree_raw": "min max Durée totale: 1 j 1 j dont: Files d'attente (cumul): 5mn 10mn Temps au guichet: 30mn 1h.",
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/74/62?l=fr",
+    "date_scraping": "2026-03-30T00:13:34.746Z"
+  },
+  {
+    "procedure_id": "78_73",
+    "titre": "Obtention de la fiche de suivi du dossier au Guichet Unique (Fiche GUCE)",
+    "domaine": "Commerce transfrontalier",
+    "nb_etapes": 3,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Obtention du numéro d'identification du produit",
+        "href": "https://douala.eregulations.org/procedure/78/73/step/299?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Paiement des frais d'obtention de la fiche de suivi du GUCE",
+        "href": "https://douala.eregulations.org/procedure/78/73/step/307?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Obtention de la fiche de suivi du GUCE",
+        "href": "https://douala.eregulations.org/procedure/78/73/step/308?l=fr"
+      }
+    ],
+    "nb_documents": 4,
+    "documents_requis": [
+      {
+        "nom": "Déclaration d'importation",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Bill of lading (connaissement)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Numéro d'identification",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Reçu de paiemen de la fiche de suivi du dossier",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Fiche de suivi du dossier"
+    ],
+    "cout_total": "Coût de la procédure CFA 12,500",
+    "cout_details": "Coût de la procédure CFA 12,500 Détails du coût CFA 12,500 pour la fiche de suivi du GUCE",
+    "duree_min": "1 j",
+    "duree_max": "1 j",
+    "duree_raw": "min max Durée totale: 1 j 1 j dont: Files d'attente (cumul): 20mn 55mn Temps au guichet: 20mn 25mn",
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/78/73?l=fr",
+    "date_scraping": "2026-03-30T00:13:41.133Z"
+  },
+  {
+    "procedure_id": "80_61",
+    "titre": "Obtention de la déclaration en douane",
+    "domaine": "Commerce transfrontalier",
+    "nb_etapes": 2,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Dépôt du dossier d'importation",
+        "href": "https://douala.eregulations.org/procedure/80/61/step/309?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Paiement des frais de commision en douane",
+        "href": "https://douala.eregulations.org/procedure/80/61/step/311?l=fr"
+      }
+    ],
+    "nb_documents": 3,
+    "documents_requis": [
+      {
+        "nom": "Carte de contribuable",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Bill of lading (connaissement)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Bordereau électronique de suivi ds cargaisons (BESC)",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [],
+    "cout_total": null,
+    "cout_details": "Procédure gratuite",
+    "duree_min": "1 j",
+    "duree_max": "1 j",
+    "duree_raw": "min max Durée totale: 1 j 1 j dont: Files d'attente (cumul): 10mn 20mn Temps au guichet: 30mn 45mn Attente entre les étapes (cumul): 0 j 1 j",
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/80/61?l=fr",
+    "date_scraping": "2026-03-30T00:13:48.177Z"
+  },
+  {
+    "procedure_id": "79_64",
+    "titre": "Paiement de la redevance portuaire et obtention de l'autorisation d'enlever",
+    "domaine": "Commerce transfrontalier",
+    "nb_etapes": 6,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Dépôt du dossier à l'agent du CNCC de la cellule du PAD-GUCE",
+        "href": "https://douala.eregulations.org/procedure/79/64/step/344?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Obtention de la facture de la redevance portuaire",
+        "href": "https://douala.eregulations.org/procedure/79/64/step/341?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Paiement de la redevance portuaire",
+        "href": "https://douala.eregulations.org/procedure/79/64/step/342?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Signature du dossier par le chef de celluile du PAD",
+        "href": "https://douala.eregulations.org/procedure/79/64/step/376?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Apposition du cachet et dépouillement du dossier",
+        "href": "https://douala.eregulations.org/procedure/79/64/step/343?l=fr"
+      },
+      {
+        "numero": 6,
+        "titre": "Obtention de l'autorisation d'enlever",
+        "href": "https://douala.eregulations.org/procedure/79/64/step/377?l=fr"
+      }
+    ],
+    "nb_documents": 9,
+    "documents_requis": [
+      {
+        "nom": "Fiche de suivi du dossier du GUCE",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Déclaration de douane (x 2)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Bill of lading (connaissement)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Pièce d'identité",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Facture de la redevance portuaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Quittance de paiement de la redevance portuaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Quittance signée par le chef de cellule du PAD - GUCE",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Bordereau électronique de suivi ds cargaisons (BESC)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Quittance de la redevance portuaire portant le cachet",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Quittance de la redevance portuaire portant le cachet",
+      "Autorisation d'enlever"
+    ],
+    "cout_total": null,
+    "cout_details": "Procédure gratuite",
+    "duree_min": "1 j",
+    "duree_max": "1 j",
+    "duree_raw": "min max Durée totale: 1 j 1 j dont: Files d'attente (cumul): 30mn 1h. 15mn Temps au guichet: 25mn 1h. Attente entre les étapes (cumul): 0 j 1 j",
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/79/64?l=fr",
+    "date_scraping": "2026-03-30T00:13:55.616Z"
+  },
+  {
+    "procedure_id": "66_65",
+    "titre": "Obtention du certificat phytosanitaire",
+    "domaine": "Commerce transfrontalier",
+    "nb_etapes": 12,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Apposition du timbre fiscal sur la demande",
+        "href": "https://douala.eregulations.org/procedure/66/65/step/253?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Dépôt de la demande et paiement des frais",
+        "href": "https://douala.eregulations.org/procedure/66/65/step/249?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Inspection du produit à exporter",
+        "href": "https://douala.eregulations.org/procedure/66/65/step/250?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Retrait du certificat phytosanitaire",
+        "href": "https://douala.eregulations.org/procedure/66/65/step/252?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Obtention du numéro d'identification du produit",
+        "href": "https://douala.eregulations.org/procedure/66/65/step/282?l=fr"
+      },
+      {
+        "numero": 6,
+        "titre": "Paiement des frais d'obtention de la fiche de suivi du GUCE",
+        "href": "https://douala.eregulations.org/procedure/66/65/step/285?l=fr"
+      },
+      {
+        "numero": 7,
+        "titre": "Obtention de la fiche de suivi du GUCE",
+        "href": "https://douala.eregulations.org/procedure/66/65/step/286?l=fr"
+      },
+      {
+        "numero": 8,
+        "titre": "Obtention du formulaire de demande de certificat phytosanitaire",
+        "href": "https://douala.eregulations.org/procedure/66/65/step/278?l=fr"
+      },
+      {
+        "numero": 9,
+        "titre": "Apposition du timbre fiscal sur la demande",
+        "href": "https://douala.eregulations.org/procedure/66/65/step/283?l=fr"
+      },
+      {
+        "numero": 10,
+        "titre": "Dépôt du dossier d'obtention du certificat phytosanitaire",
+        "href": "https://douala.eregulations.org/procedure/66/65/step/279?l=fr"
+      },
+      {
+        "numero": 11,
+        "titre": "Inspection physique du produit",
+        "href": "https://douala.eregulations.org/procedure/66/65/step/280?l=fr"
+      },
+      {
+        "numero": 12,
+        "titre": "Retrait du certificat phytosanitaire",
+        "href": "https://douala.eregulations.org/procedure/66/65/step/281?l=fr"
+      }
+    ],
+    "nb_documents": 6,
+    "documents_requis": [
+      {
+        "nom": "Demande de certificat phytosanitaire",
+        "obligatoire": 1
+      },
+      {
+        "nom": "demande de certificat phytosanitaire - timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Produit à exporter",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Fiche descriptive du produit",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Numéro d'identification",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Reçu de paiemen de la fiche de suivi du dossier",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Certificat phytosanitaire"
+    ],
+    "cout_total": "Coût de la procédure CFA 17,500",
+    "cout_details": "Coût de la procédure CFA 17,500 Détails du coût CFA 1,000 pour le teimbre fiscal à apposer sur la demande CFA 2,000 pour les frais de délivrance du certificat CFA 2,000 pour les frais d'inspection CFA 12,500 pour la fiche de suivi du GUCE",
+    "duree_min": "1 j",
+    "duree_max": "1 j",
+    "duree_raw": "min max Durée totale: 1 j 1 j dont: Files d'attente (cumul): 1h. 5mn 2h. 25mn Temps au guichet: 1h. 5mn 1h. 45mn",
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/66/65?l=fr",
+    "date_scraping": "2026-03-30T00:14:02.916Z"
+  },
+  {
+    "procedure_id": "84_53",
+    "titre": "Exportation des produits d'origine animale",
+    "domaine": "Commerce transfrontalier",
+    "nb_etapes": 9,
+    "etapes": [
+      {
+        "numero": 1,
+        "titre": "Apposition du timbre fiscal sur la demande",
+        "href": "https://douala.eregulations.org/procedure/84/53/step/399?l=fr"
+      },
+      {
+        "numero": 2,
+        "titre": "Paiement des frais d'enquête",
+        "href": "https://douala.eregulations.org/procedure/84/53/step/393?l=fr"
+      },
+      {
+        "numero": 3,
+        "titre": "Dépôt du dossier création d'un établissement d'élevage",
+        "href": "https://douala.eregulations.org/procedure/84/53/step/392?l=fr"
+      },
+      {
+        "numero": 4,
+        "titre": "Descente sur le terrain pour l'enquête technique",
+        "href": "https://douala.eregulations.org/procedure/84/53/step/394?l=fr"
+      },
+      {
+        "numero": 5,
+        "titre": "Retrait de l'autorisation",
+        "href": "https://douala.eregulations.org/procedure/84/53/step/395?l=fr"
+      },
+      {
+        "numero": 6,
+        "titre": "Apposition du timbre fiscal sur la demande d'ouverture d'un établissement de commercialisation de produits d'élevage",
+        "href": "https://douala.eregulations.org/procedure/84/53/step/401?l=fr"
+      },
+      {
+        "numero": 7,
+        "titre": "Paiement des frais d'enquête",
+        "href": "https://douala.eregulations.org/procedure/84/53/step/397?l=fr"
+      },
+      {
+        "numero": 8,
+        "titre": "Dépôt du dossier d'ouverture d'un établissement d'élevage",
+        "href": "https://douala.eregulations.org/procedure/84/53/step/396?l=fr"
+      },
+      {
+        "numero": 9,
+        "titre": "Retrait de l'autorisation",
+        "href": "https://douala.eregulations.org/procedure/84/53/step/398?l=fr"
+      }
+    ],
+    "nb_documents": 7,
+    "documents_requis": [
+      {
+        "nom": "Demande d'une autorisation de création d'un établissement d'élévage",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande de création d'un établissement d'élevage - timbrée",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Plan descriptif du projet",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Quittance des frais d'enquête (x 2)",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Accusé de réception",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande d'une autorisation d'ouverture d'un bureau de commercialisation de prosuits d'élevage",
+        "obligatoire": 1
+      },
+      {
+        "nom": "Demande d'ouverture d'un établissement - timbrée",
+        "obligatoire": 1
+      }
+    ],
+    "institutions": [],
+    "resultats": [
+      "Autorisation de création d'un établissement d'élevage"
+    ],
+    "cout_total": "Coût de la procédure CFA 16,000",
+    "cout_details": "Coût de la procédure CFA 16,000 Détails du coût CFA 1,000 pour le timbre fiscal à apposer sur la demande d'autorisation de création d'un établissement d'élevage CFA 2,000 des frais d'enquête technique pour création d'un établissement CFA 5,000 de frais de délivrance de l'autorisation de création d'un établissement d'élevage CFA 1,000 pour le timbre fiscal à apposer sur la demande d'ouverture d'un établissement de commercialisation des produits d'élevage CFA 2,000 pour les frais d'enquête d'ouverture d'un établissement de commercialisation des produits d'élevage CFA 5,000 pour les frais de délivrance de l'autorisation d'ouverture d'un établissement de commercialisation de produits d'élevage",
+    "duree_min": "44 j",
+    "duree_max": "90 j",
+    "duree_raw": "min max Durée totale: 44 j 90 j dont: Files d'attente (cumul): 40mn 1h. 20mn Temps au guichet: 1h. 30mn 3h. Attente entre les étapes (cumul): 44 j 90 j",
+    "bases_legales": [],
+    "url": "https://douala.eregulations.org/procedure/84/53?l=fr",
+    "date_scraping": "2026-03-30T00:14:09.956Z"
+  }
+]
