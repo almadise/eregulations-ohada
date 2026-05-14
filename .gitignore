@@ -3,6 +3,7 @@ web/node_modules/
 web/.next/
 .env
 .env.local
+.claude/
 *.db
 *.db-shm
 *.db-wal
@@ -16,4 +17,5 @@ comparatif_domaines.json
 rapport_*.json
 unpacked/
 web-install.log
-.claude/
+*.docx
+prompt_systeme_chatbot_pme.docx
